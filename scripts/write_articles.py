@@ -122,7 +122,23 @@ def readme(mid: str) -> str:
     except Exception:
         return ""
     t = re.sub(r"^---.*?---", "", t, flags=re.S)
+    t = re.sub(r"<!--.*?-->", " ", t, flags=re.S)
+    t = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", t)
+    t = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", t)
+    t = re.sub(r"<[^>]+>", " ", t)
     return t[:4000]
+
+
+def card_excerpt(card: str) -> str:
+    """First real paragraph of a model card: no headings, tables, badges or code."""
+    for para in re.split(r"\n\s*\n", card):
+        p = para.strip()
+        if not p or p[0] in "#|`>-*" or p.startswith("```"):
+            continue
+        p = clean(p)
+        if len(p) >= 80:
+            return clean(p, 400)
+    return ""
 
 
 def candidates(cat: str) -> list[dict]:
@@ -196,7 +212,7 @@ def brief(item: dict, card: str) -> str:
     if facts:
         lines.append(f"From the Hugging Face API on {NOW:%B %-d, %Y}:\n\n" + "\n".join(facts))
     if card:
-        first = clean(re.sub(r"[#*`>|\[\]]", " ", card), 400)
+        first = card_excerpt(card)
         if first:
             lines.append(f"From the model card:\n\n> {first}")
     lines.append(f"The model page is [{item['title']}]({item['url']}).")
@@ -217,7 +233,13 @@ def write_one(cat: str, seen: set[str]) -> str | None:
     body = body or brief(item, card)
     title = item["title"] if cat == "ai-news" else (
         f"Trending on Hugging Face: {item['title']}" if cat == "models" else f"HyperNix update: {item['title']}")
-    summary = clean(item.get("summary") or body, 220)
+    if cat == "ai-news":
+        summary = clean(item.get("summary") or body, 220)
+    else:
+        f = item.get("facts", {})
+        bits = ", ".join(str(f[k]) for k in ("pipeline_tag", "library_name") if k in f)
+        summary = (f"{item['title']} is trending on Hugging Face" if cat == "models"
+                   else f"{item['title']} was updated on Hugging Face") + (f" ({bits})." if bits else ".")
     meta = {"title": title, "date": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"), "category": cat,
             "summary": summary, "generated_by": mode,
             "sources": [{"title": f"{item['publisher']}: {item['title']}", "url": item["url"],

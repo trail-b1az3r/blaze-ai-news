@@ -289,21 +289,24 @@ def compute_graphs(bench: dict, pricing: dict) -> dict:
     # pick the largest benchmark set that enough priced models share
     allowed = set(CFG.get("graph_benchmarks") or [])  # percent-scored benchmarks only
     counts = Counter(b for v in joined.values() for b in v["scores"] if not allowed or b in allowed)
-    shared, members = [], []
-    for k in range(6, 1, -1):
-        cand = [b for b, _ in counts.most_common(k)]
-        mem = [key for key, v in joined.items() if all(b in v["scores"] for b in cand)]
-        fams = {joined[x]["family"] for x in mem}
-        if len(mem) >= 8 and len(fams) >= 4:
-            shared, members = cand, mem
-            break
+    # choose the benchmark set that covers the most families, then the most models
+    from itertools import combinations
+    top = [b for b, _ in counts.most_common(8)]
+    best_key, shared, members = None, [], []
+    for k in range(2, 6):
+        for combo in combinations(top, k):
+            mem = [key for key, v in joined.items() if all(b in v["scores"] for b in combo)]
+            fams = len({joined[x]["family"] for x in mem})
+            score = (fams, len(mem) >= 10, k >= 3, len(mem), k)
+            if best_key is None or score > best_key:
+                best_key, shared, members = score, list(combo), mem
     if not shared and counts:
         shared = [counts.most_common(1)[0][0]]
         members = [key for key, v in joined.items() if shared[0] in v["scores"]]
     points = []
     for key in members:
         v, p = joined[key], prices[key]
-        points.append({"model": v["model"], "family": v["family"], "x": p["blended_per_mtok"],
+        points.append({"model": p.get("name", v["model"]).split(": ", 1)[-1], "epoch_name": v["model"], "family": v["family"], "x": p["blended_per_mtok"],
                        "y": round(statistics.mean(v["scores"][b] for b in shared), 2),
                        "scores": {b: v["scores"][b] for b in shared}, "price_src": p["source"],
                        "input": p["input_per_mtok"], "output": p["output_per_mtok"],
@@ -346,7 +349,7 @@ def build_graphs(g: dict, bench: dict, pricing: dict) -> None:
     body = head("Graphs", "Graphs", "GPT, Claude, Qwen, DeepSeek, Kimi and Gemini compared on price and shared benchmarks. Rebuilt daily from the sources.") + f"""
 <div class="wrap" style="padding-top:28px">
 <section class="chart-block"><h2>Price vs. shared-benchmark average</h2>
-<p class="sub">Each dot is one model. Y is the mean score on the benchmarks every plotted model has results for ({E(bl)}). X is the blended API price, (3 × input + 1 × output) / 4, in USD per million tokens, on a log scale.</p>
+<p class="sub">Each dot is one model. Y is the mean score on the benchmarks every plotted model has results for ({E(bl)}). X is the blended API price, (3 × input + 1 × output) / 4, in USD per million tokens, on a log scale. Where Epoch AI lists several reasoning settings for a model, its best reported score on each benchmark is used.</p>
 <div class="legend">{legend}</div><svg class="chart" id="scatter" viewBox="0 0 960 520"></svg><p class="src">{src_line}</p></section>
 <section class="chart-block"><h2>Best model per family on the shared benchmarks</h2>
 <p class="sub">The highest-averaging model from each family above, scored on each shared benchmark (percent).</p>
