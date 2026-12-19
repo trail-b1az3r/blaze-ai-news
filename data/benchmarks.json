@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T13:20:26Z",
+ "fetched_at": "2026-12-19T18:12:27Z",
  "source": "https://epoch.ai/data/benchmark_data.zip",
  "credit": "Epoch AI, 'Capabilities & benchmarking', epoch.ai, CC BY 4.0",
  "rows": [
@@ -19741,6 +19741,15 @@
    "source": "https://epoch.ai/benchmarks"
   },
   {
+   "model": "gpt-5.2-2025-12-11_xhigh",
+   "key": "gpt-5-2",
+   "family": "GPT",
+   "benchmark": "precision_chess",
+   "score": 11.58,
+   "release_date": "2025-12-11",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
    "model": "gpt-5.4-2026-03-05_xhigh",
    "key": "gpt-5-4",
    "family": "GPT",
@@ -19828,6 +19837,15 @@
    "benchmark": "precision_chess",
    "score": 13.31,
    "release_date": "2026-09-22",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
+   "model": "kimi-k3.1-pro-together_max",
+   "key": "kimi-k3-1-pro-together",
+   "family": "Kimi",
+   "benchmark": "precision_chess",
+   "score": 12.13,
+   "release_date": "2026-10-23",
    "source": "https://epoch.ai/benchmarks"
   },
   {
