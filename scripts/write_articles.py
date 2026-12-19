@@ -143,7 +143,7 @@ def card_excerpt(card: str) -> str:
     """First real paragraph of a model card: no headings, tables, badges or code."""
     for para in re.split(r"\n\s*\n", card):
         p = para.strip()
-        if not p or p[0] in "#|`>-*" or p.startswith("```"):
+        if not p or p[0] in "#|`>-*_" or p.startswith("```"):
             continue
         p = clean(p)
         if len(p) >= 80:

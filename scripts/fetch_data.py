@@ -74,7 +74,7 @@ def fetch_pricing() -> None:
     for m in raw.get("data", []):
         mid = m.get("id", "")
         fam = family_of(mid, "openrouter")
-        if not fam or mid.endswith(":free"):
+        if not fam or ":" in mid:  # skip :free, :batch, :thinking and other variant listings
             continue
         p = m.get("pricing") or {}
         try:

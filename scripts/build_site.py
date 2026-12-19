@@ -286,6 +286,7 @@ def compute_graphs(bench: dict, pricing: dict) -> dict:
         m["scores"][r["benchmark"]] = r["score"]
         m["sources"][r["benchmark"]] = r["source"]
     prices = {}
+    pricing = {**pricing, "models": [p for p in pricing.get("models", []) if ":" not in p["id"]]}
     for p in pricing.get("models", []):
         k = aliases.get(p["key"], p["key"])
         if k in by_model and (k not in prices or p["blended_per_mtok"] < prices[k]["blended_per_mtok"]):
