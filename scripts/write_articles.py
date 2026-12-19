@@ -53,6 +53,16 @@ def clean(text: str, limit: int | None = None) -> str:
     return t
 
 
+def nice_date(s: str) -> str:
+    from email.utils import parsedate_to_datetime
+    for parse in (parsedate_to_datetime, lambda x: datetime.fromisoformat(x.replace("Z", "+00:00"))):
+        try:
+            return parse(s).strftime("%B %-d, %Y")
+        except Exception:
+            pass
+    return ""
+
+
 def slugify(s: str) -> str:
     return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", s.lower())).strip("-")[:70]
 
@@ -191,8 +201,8 @@ def llm_body(item: dict, source_text: str) -> str | None:
 def brief(item: dict, card: str) -> str:
     cat = item["category"]
     if cat == "ai-news":
-        parts = [f"{item['publisher']} published **{item['title']}**"
-                 + (f" ({item['published']})." if item["published"] else ".")]
+        when = nice_date(item["published"])
+        parts = [f"{item['publisher']} published **{item['title']}**" + (f" on {when}." if when else ".")]
         if item.get("summary"):
             parts.append(f"From the post:\n\n> {item['summary']}")
         parts.append(f"The full post is on [{item['publisher']}]({item['url']}).")
@@ -234,7 +244,7 @@ def write_one(cat: str, seen: set[str]) -> str | None:
     title = item["title"] if cat == "ai-news" else (
         f"Trending on Hugging Face: {item['title']}" if cat == "models" else f"HyperNix update: {item['title']}")
     if cat == "ai-news":
-        summary = clean(item.get("summary") or body, 220)
+        summary = clean(item.get("summary"), 220) or f"{item['publisher']} published {item['title']}."
     else:
         f = item.get("facts", {})
         bits = ", ".join(str(f[k]) for k in ("pipeline_tag", "library_name") if k in f)

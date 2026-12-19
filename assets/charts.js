@@ -67,7 +67,12 @@
       marker(gx, p.family, X(p.x), Y(p.y), 6);
       hover(gx, `<b>${p.model}</b><br>${p.family} · avg ${p.y.toFixed(1)}<br>$${p.input.toFixed(2)} in / $${p.output.toFixed(2)} out per 1M<br>blended $${p.x.toFixed(2)}`);
     });
-    Object.values(best).forEach(p => txt(svg, X(p.x) + 10, Y(p.y) - 8, p.model, { 'font-size': 11, fill: '#3f4350' }));
+    const boxes = [];
+    Object.values(best).sort((a, b) => b.y - a.y).forEach(p => {
+      const w = p.model.length * 6, x = Math.min(X(p.x) + 10, W - m.r - w), y = Y(p.y) - 8;
+      const hit = boxes.some(b => x < b.x + b.w && x + w > b.x && y - 11 < b.y && y > b.y - 11);
+      if (!hit) { boxes.push({ x, y, w }); txt(svg, x, y, p.model, { 'font-size': 11, fill: '#3f4350' }); }
+    });
   })();
 
   // ---------- 2. best per family, per benchmark ----------
@@ -83,13 +88,12 @@
       ms.forEach((p, j) => {
         const v = p.scores[b], x = gx + j * (bw + 2), y = Y(v);
         const r = el('path', { d: `M${x},${Y(0)} V${y + 4} q0,-4 4,-4 h${bw - 8} q4,0 4,4 V${Y(0)} Z`, fill: g.families[p.family] }, svg);
-        hover(r, `<b>${p.model}</b><br>${b.replace(/_/g, ' ')}: ${v.toFixed(1)}%`);
+        hover(r, `<b>${p.model}</b><br>${(g.bench_names || {})[b] || b}: ${v.toFixed(1)}%`);
       });
-      txt(svg, m.l + i * gw + gw / 2, H - m.b + 20, b.replace(/_/g, ' ').slice(0, 26), { 'text-anchor': 'middle' });
+      txt(svg, m.l + i * gw + gw / 2, H - m.b + 20, (g.bench_names || {})[b] || b, { 'text-anchor': 'middle' });
     });
     axes(svg, m, W, H);
-    ms.forEach((p, j) => txt(svg, m.l + j * 150, H - 12, `${p.family}: ${p.model}`.slice(0, 26), { 'font-size': 11, fill: '#6b7080' }));
-  })();
+      })();
 
   // ---------- 3. joke: version number vs release date ----------
   (() => {

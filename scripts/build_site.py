@@ -20,6 +20,13 @@ ROOT = Path(__file__).resolve().parent.parent
 CFG = json.loads((ROOT / "config" / "site.json").read_text())
 OUT = ROOT / "_site"
 FAM = CFG["families"]
+BNAME = CFG.get("benchmark_names", {})
+
+
+def bname(b: str) -> str:
+    return BNAME.get(b, b.replace("_external", "").replace("_", " "))
+
+
 CAT_LABEL = {"ai-news": "AI News", "models": "Models", "hypernix": "HyperNix"}
 E = html.escape
 
@@ -80,7 +87,10 @@ def head(eyebrow: str, word: str, desc: str) -> str:
 # ------------------------------------------------------------ title card
 def wrap_words(text: str, width: int) -> list[str]:
     lines, cur = [], ""
+    words = []
     for w in text.split():
+        words += [w[i:i + width] for i in range(0, len(w), width)] or [w]
+    for w in words:
         if len(cur) + len(w) + 1 > width and cur:
             lines.append(cur)
             cur = w
@@ -91,8 +101,8 @@ def wrap_words(text: str, width: int) -> list[str]:
 
 
 def title_card(a: dict) -> str:
-    lines = wrap_words(a["title"], 30)[:3]
-    if len(wrap_words(a["title"], 30)) > 3:
+    lines = wrap_words(a["title"], 28)[:3]
+    if len(wrap_words(a["title"], 28)) > 3:
         lines[-1] = lines[-1][:27] + "…"
     y0 = 140 - 16 * (len(lines) - 1)
     txt = "".join(f'<text x="40" y="{y0 + i * 34}" font-size="28" font-weight="700" fill="#0b0b0f">{E(l)}</text>'
@@ -105,7 +115,7 @@ def title_card(a: dict) -> str:
         chips += (f'<rect x="{x}" y="{y0 + len(lines) * 34}" width="{w:.0f}" height="22" rx="11" fill="#fff" stroke="#e6e8ee"/>'
                   f'<text x="{x + 7}" y="{y0 + len(lines) * 34 + 15}" font-size="10.5" fill="#3f4350">{E(c)}</text>')
         x += w + 8
-    return f"""<svg viewBox="0 0 503 282" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Title card: {E(a['title'])}" font-family="Inter,system-ui,sans-serif">
+    return f"""<svg viewBox="0 0 503 282" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Title card: {E(a['title'])}" font-family="Inter,system-ui,sans-serif">
 <defs><radialGradient id="g1" cx="85%" cy="10%" r="45%"><stop offset="0" stop-color="#cfe0ff"/><stop offset="1" stop-color="#cfe0ff" stop-opacity="0"/></radialGradient>
 <radialGradient id="g2" cx="8%" cy="92%" r="35%"><stop offset="0" stop-color="#fff1c2"/><stop offset="1" stop-color="#fff1c2" stop-opacity="0"/></radialGradient></defs>
 <rect width="503" height="282" fill="#f7f9fd"/><rect width="503" height="282" fill="url(#g1)"/><rect width="503" height="282" fill="url(#g2)"/>
@@ -179,7 +189,7 @@ def build_front(arts: list[dict], rs: dict, graphs: dict) -> None:
     else:
         lead, stories = '<div class="empty">The first articles arrive with the next article run.</div>', ""
     top = "".join(f'<li><span>{E(e["model"] or "?")}<span class="small">RSOSTB score {e["rsostb_score"]:,.0f} · v{e["benchmark_version"]}</span></span></li>'
-                  for e in rs.get("entries", [])[:5] if e.get("rsostb_score") is not None)
+                  for e in [x for x in rs.get("entries", []) if x.get("rsostb_score") is not None and x.get("kind") in (None, "model")][:5])
     best = "".join(f'<li><span>{E(p["model"])}<span class="small">{p["family"]} · avg {p["y"]:.1f} · ${p["x"]:.2f}/M tok</span></span></li>'
                    for p in sorted(graphs.get("scatter", {}).get("points", []), key=lambda p: -p["y"])[:5])
     rail = (f'<aside class="rail"><h4>RSOSTBTEST-pro leaders</h4><ol>{top or "<li><span>No data yet</span></li>"}</ol>'
@@ -221,7 +231,7 @@ def build_benchmarks(rs: dict) -> None:
     vers = sorted({str(e["benchmark_version"]) for e in ents if e.get("benchmark_version")})
     mets = ["reasoning", "coding", "knowledge", "instruction_following", "agentic", "safety"]
     rows = "".join(
-        f'<tr data-v="{e["benchmark_version"]}"><td class="num">{i}</td><td>{E(str(e["model"]))}</td><td>{E(str(e.get("provider") or ""))}</td>'
+        f'<tr data-v="{e["benchmark_version"]}"><td class="num">{i}</td><td>{E(str(e["model"]))}</td><td>{E(str(e.get("provider") or ""))}</td><td>{E(str(e.get("kind") or ""))}</td>'
         f'<td>v{e["benchmark_version"]}</td><td class="num">{e["rsostb_score"]:,.0f}</td><td class="num">{(e.get("normalized") or 0) * 100:.1f}</td>'
         + "".join(f'<td class="num">{e["metrics"].get(m, float("nan")):.1f}</td>' for m in mets)
         + f'<td class="num">{e.get("n_tasks") or ""}</td><td>{"yes" if e.get("full_run") else "no"}</td></tr>'
@@ -231,8 +241,8 @@ def build_benchmarks(rs: dict) -> None:
     fetched = rs.get("fetched_at", "not fetched yet")
     body = head("Benchmarks", "RSOSTBTEST-pro", "Rayofire's Basic Orbital Strike Cannon Test (large): results from the public leaderboard, re-read daily.") + \
         f"""<div class="wrap"><div class="meta-row"><span class="total">Entries · {len(ents)}</span><select id="ver">{opts}</select></div>
-<div class="tbl-wrap"><table id="rs"><thead><tr><th class="num">#</th><th>Model</th><th>Provider</th><th>Version</th><th class="num">RSOSTB score</th><th class="num">Normalized %</th>{hdr}<th class="num">Tasks</th><th>Full run</th></tr></thead>
-<tbody>{rows or '<tr><td colspan="14">No data yet.</td></tr>'}</tbody></table></div>
+<div class="tbl-wrap"><table id="rs"><thead><tr><th class="num">#</th><th>Model</th><th>Provider</th><th>Kind</th><th>Version</th><th class="num">RSOSTB score</th><th class="num">Normalized %</th>{hdr}<th class="num">Tasks</th><th>Full run</th></tr></thead>
+<tbody>{rows or '<tr><td colspan="15">No data yet.</td></tr>'}</tbody></table></div>
 <p class="note">Source: <a href="{E(rs.get('page', CFG['sources']['rsostbtest_page']))}">RSOSTBTEST-pro leaderboard</a> (<a href="{E(rs.get('source', CFG['sources']['rsostbtest']))}">leaderboard.json</a>), fetched {E(fetched)}. Scores are on the benchmark's own -500 to 150,000 scale; only compare runs of the same version.</p></div>"""
     js = """<script>
 const t=document.getElementById('rs');document.getElementById('ver').onchange=e=>{for(const r of t.tBodies[0].rows)r.style.display=(e.target.value==='all'||r.dataset.v===e.target.value)?'':'none'};
@@ -320,12 +330,12 @@ def compute_graphs(bench: dict, pricing: dict) -> dict:
     joke = []
     for key, v in by_model.items():
         ver = version_of(v["family"], v["model"])
-        if ver is not None and v.get("release_date"):
+        if ver is not None and 0 < ver <= 10 and v.get("release_date"):
             joke.append({"model": v["model"], "family": v["family"], "v": ver, "date": v["release_date"], "src": "Epoch AI release date"})
     seen = {j["model"].lower() for j in joke}
     for p in pricing.get("models", []):
         ver = version_of(p["family"], p["id"].split("/")[-1])
-        if ver is not None and p.get("listed") and p["key"] not in by_model and p["name"].lower() not in seen:
+        if ver is not None and 0 < ver <= 10 and p.get("listed") and p["key"] not in by_model and p["name"].lower() not in seen:
             joke.append({"model": p["name"], "family": p["family"], "v": ver, "date": p["listed"], "src": "date listed on OpenRouter"})
     joke.sort(key=lambda j: j["date"])
     return {"scatter": {"benchmarks": shared, "points": sorted(points, key=lambda p: p["x"])},
@@ -336,7 +346,7 @@ def compute_graphs(bench: dict, pricing: dict) -> dict:
 
 def build_graphs(g: dict, bench: dict, pricing: dict) -> None:
     sb = g["scatter"]["benchmarks"]
-    bl = ", ".join(b.replace("_", " ") for b in sb) or "none yet"
+    bl = ", ".join(bname(b) for b in sb) or "none yet"
     src_line = (f'Benchmarks: <a href="{CFG["sources"]["benchmarks_page"]}">Epoch AI</a> (CC BY 4.0), fetched {E(str(bench.get("fetched_at")))}. '
                 f'Prices: <a href="https://openrouter.ai/models">OpenRouter models API</a>, fetched {E(str(pricing.get("fetched_at")))}.')
     trs = "".join(
@@ -355,13 +365,14 @@ def build_graphs(g: dict, bench: dict, pricing: dict) -> None:
 <p class="sub">The highest-averaging model from each family above, scored on each shared benchmark (percent).</p>
 <div class="legend">{legend}</div><svg class="chart" id="bars" viewBox="0 0 960 420"></svg><p class="src">{src_line}</p></section>
 <section class="chart-block"><h2>The numbers behind the dots</h2><p class="sub">Every figure links to where it came from (b1, b2, … are the benchmark sources in the order above).</p>
-<div class="tbl-wrap"><table><thead><tr><th>Model</th><th>Family</th><th class="num">Avg</th>{"".join(f'<th class="num">{E(b.replace("_", " "))}</th>' for b in sb)}<th class="num">Input $/M</th><th class="num">Output $/M</th><th class="num">Blended $/M</th><th>Sources</th></tr></thead>
+<div class="tbl-wrap"><table><thead><tr><th>Model</th><th>Family</th><th class="num">Avg</th>{"".join(f'<th class="num">{E(bname(b))}</th>' for b in sb)}<th class="num">Input $/M</th><th class="num">Output $/M</th><th class="num">Blended $/M</th><th>Sources</th></tr></thead>
 <tbody>{trs or '<tr><td colspan="9">No data yet.</td></tr>'}</tbody></table></div></section>
 <section class="chart-block joke"><h2>Version number vs. release date</h2>
 <p class="sub">Not a benchmark. Every GPT, Claude, Qwen, DeepSeek, Kimi and Gemini model we could date, by the version number in its name. Zoom in to read the Y axis.</p>
 <div class="legend">{legend}</div><svg class="chart" id="joke" viewBox="0 0 960 460"></svg>
 <p class="src">Release dates from <a href="{CFG['sources']['benchmarks_page']}">Epoch AI</a>; models Epoch doesn't list use the date they were listed on <a href="https://openrouter.ai/models">OpenRouter</a> (hollow dots). Version = the number in the model's name.</p></section>
 </div>"""
+    g["bench_names"] = {b: bname(b) for b in sb}
     w(OUT / "graphs" / "graphs.json", json.dumps(g))
     w(OUT / "graphs" / "index.html", page("../", "graphs/", "Graphs", body, scripts='<script src="../assets/charts.js"></script>'))
 

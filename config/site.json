@@ -77,5 +77,20 @@
     "weirdml_v3_external",
     "fictionlivebench_external",
     "gdpval_external"
-  ]
+  ],
+  "benchmark_names": {
+    "gpqa_diamond": "GPQA Diamond",
+    "otis_mock_aime_2024_2025": "OTIS Mock AIME 2024-25",
+    "frontiermath_tiers_1_3_v2": "FrontierMath T1-3",
+    "frontiermath": "FrontierMath",
+    "simpleqa_verified": "SimpleQA Verified",
+    "simplebench_external": "SimpleBench",
+    "math_level_5": "MATH Level 5",
+    "swe_bench_verified": "SWE-bench Verified",
+    "aider_polyglot_external": "Aider Polyglot",
+    "terminalbench_external": "Terminal-Bench",
+    "weirdml_v3_external": "WeirdML v3",
+    "fictionlivebench_external": "Fiction.LiveBench",
+    "gdpval_external": "GDPval"
+  }
 }

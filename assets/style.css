@@ -112,7 +112,7 @@ img, svg { display: block; max-width: 100%; }
 .front { display: grid; grid-template-columns: minmax(0,1fr) 300px; gap: 40px; padding: 28px 0 64px; }
 .lead { display: grid; grid-template-columns: 1.25fr 1fr; gap: 24px; padding-bottom: 28px; border-bottom: 1px solid var(--line); }
 .lead .thumb { aspect-ratio: 16 / 9; border-radius: 4px; overflow: hidden; background: #f3f4f7; }
-.lead h2 { font-size: 30px; line-height: 1.15; letter-spacing: -.02em; margin: 8px 0 10px; }
+.lead h2 { font-size: 26px; line-height: 1.15; letter-spacing: -.02em; margin: 8px 0 10px; }
 .lead p { margin: 0 0 12px; color: var(--ink-2); font-size: 17px; }
 .kick { font-size: 13px; font-weight: 600; color: var(--muted); }
 .kick:hover { color: var(--wire); }
