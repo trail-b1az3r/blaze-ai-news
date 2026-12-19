@@ -287,7 +287,8 @@ def compute_graphs(bench: dict, pricing: dict) -> dict:
         print("graphs: priced but unmatched keys (add to config aliases if they should match):", ", ".join(unmatched[:60]))
 
     # pick the largest benchmark set that enough priced models share
-    counts = Counter(b for v in joined.values() for b in v["scores"])
+    allowed = set(CFG.get("graph_benchmarks") or [])  # percent-scored benchmarks only
+    counts = Counter(b for v in joined.values() for b in v["scores"] if not allowed or b in allowed)
     shared, members = [], []
     for k in range(6, 1, -1):
         cand = [b for b, _ in counts.most_common(k)]

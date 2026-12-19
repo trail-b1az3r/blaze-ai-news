@@ -62,5 +62,20 @@
     "ai-news",
     "hypernix"
   ],
-  "aliases": {}
+  "aliases": {},
+  "graph_benchmarks": [
+    "gpqa_diamond",
+    "math_level_5",
+    "swe_bench_verified",
+    "otis_mock_aime_2024_2025",
+    "frontiermath",
+    "frontiermath_tiers_1_3_v2",
+    "simpleqa_verified",
+    "aider_polyglot_external",
+    "terminalbench_external",
+    "simplebench_external",
+    "weirdml_v3_external",
+    "fictionlivebench_external",
+    "gdpval_external"
+  ]
 }
