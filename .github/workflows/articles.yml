@@ -1,0 +1,40 @@
+name: Write articles
+on:
+  schedule:
+    - cron: "5 14 * * *"   # 6:05 AM Pacific (standard time)
+    - cron: "5 2 * * *"    # 6:05 PM Pacific (standard time)
+  workflow_dispatch:
+    inputs:
+      count: { description: "How many articles", default: "1" }
+      category: { description: "ai-news, models or hypernix (blank = rotate)", default: "" }
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: articles
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Write
+        env:
+          # Optional: set these to have a model write the body from the source.
+          # Leave unset and the script writes a short sourced brief instead.
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+        run: |
+          python scripts/write_articles.py -n "${{ inputs.count || '1' }}" ${{ inputs.category && format('-c {0}', inputs.category) || '' }}
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/articles data/seen.json
+          git diff --cached --quiet || { git commit -m "articles: $(date -u +%F)"; git pull --rebase -q && git push; }
+  site:
+    needs: write
+    uses: ./.github/workflows/site.yml

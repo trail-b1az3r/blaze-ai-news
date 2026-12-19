@@ -1,0 +1,66 @@
+{
+  "title": "Blaze AI Desk",
+  "tagline": "AI news, model releases, HyperNix notes, benchmarks and graphs. Every figure links to its source.",
+  "base_url": "/blaze-ai-news",
+  "families": {
+    "GPT": {
+      "color": "#257de0",
+      "openrouter": "^openai/(gpt|chatgpt)",
+      "match": "\\bgpt"
+    },
+    "Claude": {
+      "color": "#f47230",
+      "openrouter": "^anthropic/claude",
+      "match": "\\bclaude"
+    },
+    "Qwen": {
+      "color": "#00b894",
+      "openrouter": "^qwen/",
+      "match": "\\bqwen|qwq"
+    },
+    "DeepSeek": {
+      "color": "#f2a600",
+      "openrouter": "^deepseek/",
+      "match": "deepseek"
+    },
+    "Kimi": {
+      "color": "#ee7fac",
+      "openrouter": "^moonshotai/kimi",
+      "match": "\\bkimi"
+    },
+    "Gemini": {
+      "color": "#008a17",
+      "openrouter": "^google/gemini",
+      "match": "\\bgemini"
+    }
+  },
+  "sources": {
+    "pricing": "https://openrouter.ai/api/v1/models",
+    "benchmarks": "https://epoch.ai/data/benchmark_data.zip",
+    "benchmarks_page": "https://epoch.ai/benchmarks",
+    "rsostbtest": "https://huggingface.co/spaces/ray0rf1re/RSOSTBTEST-pro/resolve/main/leaderboard.json",
+    "rsostbtest_page": "https://huggingface.co/spaces/ray0rf1re/RSOSTBTEST-pro"
+  },
+  "feeds": {
+    "ai-news": [
+      "https://huggingface.co/blog/feed.xml",
+      "https://openai.com/news/rss.xml",
+      "https://deepmind.google/blog/rss.xml",
+      "https://blog.google/technology/ai/rss/",
+      "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "https://techcrunch.com/category/artificial-intelligence/feed/"
+    ]
+  },
+  "hf_trending": "https://huggingface.co/api/models?sort=trendingScore&direction=-1&limit=25",
+  "hypernix_authors": [
+    "ray0rf1re",
+    "hyperNix-ai"
+  ],
+  "category_order": [
+    "ai-news",
+    "models",
+    "ai-news",
+    "hypernix"
+  ],
+  "aliases": {}
+}

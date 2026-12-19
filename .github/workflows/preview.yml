@@ -1,0 +1,37 @@
+name: Preview screenshots
+# Builds the site and pushes full-page screenshots to the "preview" branch,
+# so the look can be checked before the site is public.
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt playwright && python -m playwright install --with-deps chromium
+      - run: python scripts/build_site.py
+      - run: |
+          (cd _site && python -m http.server 8000 &) ; sleep 2
+          mkdir -p shots
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          pages = {"front": "", "blog": "blog/", "graphs": "graphs/", "benchmarks": "benchmarks/", "papers": "papers/"}
+          with sync_playwright() as p:
+              b = p.chromium.launch()
+              pg = b.new_page(viewport={"width": 1440, "height": 900})
+              for name, path in pages.items():
+                  pg.goto(f"http://127.0.0.1:8000/{path}", wait_until="networkidle")
+                  pg.wait_for_timeout(800)
+                  pg.screenshot(path=f"shots/{name}.jpg", full_page=True, quality=70, type="jpeg")
+              arts = pg.eval_on_selector_all("a.card", "els => els.map(e => e.getAttribute('href'))")
+              if arts:
+                  pg.goto("http://127.0.0.1:8000/blog/" + arts[0].split("blog/")[-1], wait_until="networkidle")
+                  pg.screenshot(path="shots/article.jpg", full_page=True, quality=70, type="jpeg")
+              b.close()
+          PY
+      - run: |
+          cd shots && git init -q -b preview && git add . \
+          && git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "preview $(date -u +%FT%TZ)" \
+          && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" preview
