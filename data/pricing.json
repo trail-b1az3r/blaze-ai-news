@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T13:29:14Z",
+ "fetched_at": "2026-12-20T18:14:43Z",
  "source": "https://openrouter.ai/api/v1/models",
  "note": "USD per 1M tokens. Blended = (3 x input + 1 x output) / 4.",
  "models": [
@@ -1636,9 +1636,9 @@
    "name": "Qwen: Qwen3.6 35B A3B",
    "family": "Qwen",
    "key": "qwen3-6-35b-a3b",
-   "input_per_mtok": 0.117,
-   "output_per_mtok": 0.878,
-   "blended_per_mtok": 0.3073,
+   "input_per_mtok": 0.12,
+   "output_per_mtok": 0.9,
+   "blended_per_mtok": 0.315,
    "listed": "2026-04-27",
    "source": "https://openrouter.ai/qwen/qwen3.6-35b-a3b"
   },
