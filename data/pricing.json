@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T18:12:27Z",
+ "fetched_at": "2026-12-20T07:52:46Z",
  "source": "https://openrouter.ai/api/v1/models",
  "note": "USD per 1M tokens. Blended = (3 x input + 1 x output) / 4.",
  "models": [
@@ -360,9 +360,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
    "family": "DeepSeek",
    "key": "deepseek-v4-1-flash-1017",
-   "input_per_mtok": 0.1,
-   "output_per_mtok": 0.4,
-   "blended_per_mtok": 0.175,
+   "input_per_mtok": 0.098,
+   "output_per_mtok": 0.294,
+   "blended_per_mtok": 0.147,
    "listed": "2026-10-17",
    "source": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017"
   },
@@ -679,9 +679,9 @@
    "name": "MoonshotAI: Kimi K2.5",
    "family": "Kimi",
    "key": "kimi-k2-5",
-   "input_per_mtok": 0.5,
-   "output_per_mtok": 2.5,
-   "blended_per_mtok": 1.0,
+   "input_per_mtok": 0.6,
+   "output_per_mtok": 3.0,
+   "blended_per_mtok": 1.2,
    "listed": "2026-01-27",
    "source": "https://openrouter.ai/moonshotai/kimi-k2.5"
   },
@@ -1559,9 +1559,9 @@
    "name": "Qwen: Qwen3.5-35B-A3B",
    "family": "Qwen",
    "key": "qwen3-5-35b-a3b",
-   "input_per_mtok": 0.065,
-   "output_per_mtok": 0.75,
-   "blended_per_mtok": 0.2363,
+   "input_per_mtok": 0.15,
+   "output_per_mtok": 1.0,
+   "blended_per_mtok": 0.3625,
    "listed": "2026-02-25",
    "source": "https://openrouter.ai/qwen/qwen3.5-35b-a3b"
   },
@@ -1581,9 +1581,9 @@
    "name": "Qwen: Qwen3.5-9B",
    "family": "Qwen",
    "key": "qwen3-5-9b",
-   "input_per_mtok": 0.052,
-   "output_per_mtok": 0.076,
-   "blended_per_mtok": 0.058,
+   "input_per_mtok": 0.085,
+   "output_per_mtok": 0.125,
+   "blended_per_mtok": 0.095,
    "listed": "2026-03-10",
    "source": "https://openrouter.ai/qwen/qwen3.5-9b"
   },
