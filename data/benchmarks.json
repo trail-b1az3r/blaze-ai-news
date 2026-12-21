@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T08:42:40Z",
+ "fetched_at": "2026-12-21T16:55:46Z",
  "source": "https://epoch.ai/data/benchmark_data.zip",
  "credit": "Epoch AI, 'Capabilities & benchmarking', epoch.ai, CC BY 4.0",
  "rows": [
@@ -17149,6 +17149,15 @@
    "source": "https://epoch.ai/benchmarks"
   },
   {
+   "model": "gemini-4-hydrogen_xhigh",
+   "key": "gemini-4-hydrogen",
+   "family": "Gemini",
+   "benchmark": "mirrorcode",
+   "score": 58.89,
+   "release_date": "2026-11-12",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
    "model": "gemini-4-neon_xhigh",
    "key": "gemini-4-neon",
    "family": "Gemini",
@@ -17290,6 +17299,15 @@
    "benchmark": "mirrorcode",
    "score": 43.33,
    "release_date": "2026-10-23",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
+   "model": "kimi-k3-together_max",
+   "key": "kimi-k3-together",
+   "family": "Kimi",
+   "benchmark": "mirrorcode",
+   "score": 50.0,
+   "release_date": "2026-07-16",
    "source": "https://epoch.ai/benchmarks"
   },
   {
