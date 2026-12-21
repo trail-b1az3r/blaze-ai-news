@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T16:55:46Z",
+ "fetched_at": "2026-12-21T21:59:31Z",
  "source": "https://openrouter.ai/api/v1/models",
  "note": "USD per 1M tokens. Blended = (3 x input + 1 x output) / 4.",
  "models": [
@@ -169,6 +169,17 @@
    "source": "https://openrouter.ai/anthropic/claude-opus-5.5"
   },
   {
+   "id": "anthropic/claude-opus-5.6",
+   "name": "Anthropic: Claude Opus 5.6",
+   "family": "Claude",
+   "key": "claude-opus-5-6",
+   "input_per_mtok": 4.0,
+   "output_per_mtok": 20.0,
+   "blended_per_mtok": 8.0,
+   "listed": "2026-12-21",
+   "source": "https://openrouter.ai/anthropic/claude-opus-5.6"
+  },
+  {
    "id": "anthropic/claude-sonnet-4.5",
    "name": "Anthropic: Claude Sonnet 4.5",
    "family": "Claude",
@@ -211,6 +222,17 @@
    "blended_per_mtok": 4.0,
    "listed": "2026-09-28",
    "source": "https://openrouter.ai/anthropic/claude-sonnet-5.5"
+  },
+  {
+   "id": "anthropic/claude-sonnet-5.6",
+   "name": "Anthropic: Claude Sonnet 5.6",
+   "family": "Claude",
+   "key": "claude-sonnet-5-6",
+   "input_per_mtok": 2.0,
+   "output_per_mtok": 10.0,
+   "blended_per_mtok": 4.0,
+   "listed": "2026-12-21",
+   "source": "https://openrouter.ai/anthropic/claude-sonnet-5.6"
   },
   {
    "id": "deepseek/deepseek-chat",
@@ -327,9 +349,9 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "family": "DeepSeek",
    "key": "deepseek-v4-pro",
-   "input_per_mtok": 0.8773,
-   "output_per_mtok": 1.5082,
-   "blended_per_mtok": 1.035,
+   "input_per_mtok": 0.7437,
+   "output_per_mtok": 1.5099,
+   "blended_per_mtok": 0.9353,
    "listed": "2026-04-24",
    "source": "https://openrouter.ai/deepseek/deepseek-v4-pro"
   },
@@ -1247,6 +1269,17 @@
    "source": "https://openrouter.ai/openai/gpt-6.2-astra-pro"
   },
   {
+   "id": "openai/gpt-6.2-cyber",
+   "name": "OpenAI: GPT-6.2 Cyber",
+   "family": "GPT",
+   "key": "gpt-6-2-cyber",
+   "input_per_mtok": 40.0,
+   "output_per_mtok": 200.0,
+   "blended_per_mtok": 80.0,
+   "listed": "2026-12-21",
+   "source": "https://openrouter.ai/openai/gpt-6.2-cyber"
+  },
+  {
    "id": "openai/gpt-6.2-sol",
    "name": "OpenAI: GPT-6.2 Sol",
    "family": "GPT",
@@ -1581,9 +1614,9 @@
    "name": "Qwen: Qwen3.5-9B",
    "family": "Qwen",
    "key": "qwen3-5-9b",
-   "input_per_mtok": 0.085,
-   "output_per_mtok": 0.125,
-   "blended_per_mtok": 0.095,
+   "input_per_mtok": 0.081,
+   "output_per_mtok": 0.119,
+   "blended_per_mtok": 0.0905,
    "listed": "2026-03-10",
    "source": "https://openrouter.ai/qwen/qwen3.5-9b"
   },
