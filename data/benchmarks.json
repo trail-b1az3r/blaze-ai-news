@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T15:03:59Z",
+ "fetched_at": "2026-12-22T20:19:20Z",
  "source": "https://epoch.ai/data/benchmark_data.zip",
  "credit": "Epoch AI, 'Capabilities & benchmarking', epoch.ai, CC BY 4.0",
  "rows": [
@@ -17221,6 +17221,15 @@
    "source": "https://epoch.ai/benchmarks"
   },
   {
+   "model": "claude-opus-4-5-20251101_59K",
+   "key": "claude-opus-4-5",
+   "family": "Claude",
+   "benchmark": "mirrorcode",
+   "score": 18.89,
+   "release_date": "2025-11-24",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
    "model": "claude-opus-4-6_max",
    "key": "claude-opus-4-6",
    "family": "Claude",
@@ -19945,6 +19954,15 @@
    "benchmark": "precision_chess",
    "score": 25.3,
    "release_date": "2026-09-22",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
+   "model": "claude-opus-5-6_max",
+   "key": "claude-opus-5-6",
+   "family": "Claude",
+   "benchmark": "precision_chess",
+   "score": 38.83,
+   "release_date": "2026-12-21",
    "source": "https://epoch.ai/benchmarks"
   },
   {
