@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T21:59:31Z",
+ "fetched_at": "2026-12-22T08:42:24Z",
  "source": "https://epoch.ai/data/benchmark_data.zip",
  "credit": "Epoch AI, 'Capabilities & benchmarking', epoch.ai, CC BY 4.0",
  "rows": [
@@ -2785,6 +2785,15 @@
    "source": "https://epoch.ai/benchmarks"
   },
   {
+   "model": "claude-opus-5-6_max",
+   "key": "claude-opus-5-6",
+   "family": "Claude",
+   "benchmark": "chess_puzzles",
+   "score": 80.0,
+   "release_date": "2026-12-21",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
    "model": "claude-sonnet-4-5-20250929_59K",
    "key": "claude-sonnet-4-5",
    "family": "Claude",
@@ -2818,6 +2827,15 @@
    "benchmark": "chess_puzzles",
    "score": 59.0,
    "release_date": "2026-09-28",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
+   "model": "claude-sonnet-5-6_max",
+   "key": "claude-sonnet-5-6",
+   "family": "Claude",
+   "benchmark": "chess_puzzles",
+   "score": 57.0,
+   "release_date": "2026-12-21",
    "source": "https://epoch.ai/benchmarks"
   },
   {
@@ -11839,12 +11857,30 @@
    "source": "https://epoch.ai/benchmarks"
   },
   {
+   "model": "claude-opus-5-6_max",
+   "key": "claude-opus-5-6",
+   "family": "Claude",
+   "benchmark": "furniture_assembly",
+   "score": 94.17,
+   "release_date": "2026-12-21",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
    "model": "claude-sonnet-5-5_max",
    "key": "claude-sonnet-5-5",
    "family": "Claude",
    "benchmark": "furniture_assembly",
    "score": 75.0,
    "release_date": "2026-09-28",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
+   "model": "claude-sonnet-5-6_max",
+   "key": "claude-sonnet-5-6",
+   "family": "Claude",
+   "benchmark": "furniture_assembly",
+   "score": 87.5,
+   "release_date": "2026-12-21",
    "source": "https://epoch.ai/benchmarks"
   },
   {
@@ -17563,6 +17599,15 @@
    "source": "https://epoch.ai/benchmarks"
   },
   {
+   "model": "claude-opus-5-6_max",
+   "key": "claude-opus-5-6",
+   "family": "Claude",
+   "benchmark": "mystery_game_puzzles",
+   "score": 98.0,
+   "release_date": "2026-12-21",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
    "model": "claude-sonnet-4-5-20250929_48K",
    "key": "claude-sonnet-4-5",
    "family": "Claude",
@@ -17596,6 +17641,15 @@
    "benchmark": "mystery_game_puzzles",
    "score": 65.0,
    "release_date": "2026-09-28",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
+   "model": "claude-sonnet-5-6_max",
+   "key": "claude-sonnet-5-6",
+   "family": "Claude",
+   "benchmark": "mystery_game_puzzles",
+   "score": 86.0,
+   "release_date": "2026-12-21",
    "source": "https://epoch.ai/benchmarks"
   },
   {
@@ -18544,6 +18598,15 @@
    "source": "https://epoch.ai/benchmarks"
   },
   {
+   "model": "claude-opus-5-6_max",
+   "key": "claude-opus-5-6",
+   "family": "Claude",
+   "benchmark": "otis_mock_aime_2024_2025",
+   "score": 100.0,
+   "release_date": "2026-12-21",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
    "model": "claude-sonnet-4-20250514_32K",
    "key": "claude-sonnet-4",
    "family": "Claude",
@@ -18586,6 +18649,15 @@
    "benchmark": "otis_mock_aime_2024_2025",
    "score": 100.0,
    "release_date": "2026-09-28",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
+   "model": "claude-sonnet-5-6_max",
+   "key": "claude-sonnet-5-6",
+   "family": "Claude",
+   "benchmark": "otis_mock_aime_2024_2025",
+   "score": 100.0,
+   "release_date": "2026-12-21",
    "source": "https://epoch.ai/benchmarks"
   },
   {
@@ -22252,6 +22324,15 @@
    "source": "https://epoch.ai/benchmarks"
   },
   {
+   "model": "claude-opus-5-6_max",
+   "key": "claude-opus-5-6",
+   "family": "Claude",
+   "benchmark": "simpleqa_verified",
+   "score": 89.1,
+   "release_date": "2026-12-21",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
    "model": "claude-sonnet-4-5-20250929_59K",
    "key": "claude-sonnet-4-5",
    "family": "Claude",
@@ -22285,6 +22366,15 @@
    "benchmark": "simpleqa_verified",
    "score": 46.5,
    "release_date": "2026-09-28",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
+   "model": "claude-sonnet-5-6_max",
+   "key": "claude-sonnet-5-6",
+   "family": "Claude",
+   "benchmark": "simpleqa_verified",
+   "score": 72.4,
+   "release_date": "2026-12-21",
    "source": "https://epoch.ai/benchmarks"
   },
   {
