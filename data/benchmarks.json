@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T08:42:24Z",
+ "fetched_at": "2026-12-22T15:03:59Z",
  "source": "https://epoch.ai/data/benchmark_data.zip",
  "credit": "Epoch AI, 'Capabilities & benchmarking', epoch.ai, CC BY 4.0",
  "rows": [
@@ -2980,6 +2980,15 @@
    "benchmark": "chess_puzzles",
    "score": 83.0,
    "release_date": "2026-11-18",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
+   "model": "gemini-helium_xhigh",
+   "key": "gemini-helium",
+   "family": "Gemini",
+   "benchmark": "chess_puzzles",
+   "score": 76.0,
+   "release_date": "2026-12-18",
    "source": "https://epoch.ai/benchmarks"
   },
   {
@@ -6247,6 +6256,15 @@
    "benchmark": "ebr_bench",
    "score": 98.1,
    "release_date": "2026-11-18",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
+   "model": "gemini-helium_xhigh",
+   "key": "gemini-helium",
+   "family": "Gemini",
+   "benchmark": "ebr_bench",
+   "score": 60.95,
+   "release_date": "2026-12-18",
    "source": "https://epoch.ai/benchmarks"
   },
   {
@@ -10570,6 +10588,15 @@
    "source": "https://epoch.ai/benchmarks"
   },
   {
+   "model": "gemini-helium_xhigh",
+   "key": "gemini-helium",
+   "family": "Gemini",
+   "benchmark": "frontiermath_tier_4_v2",
+   "score": 87.8,
+   "release_date": "2026-12-18",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
    "model": "gpt-5-2025-08-07_high",
    "key": "gpt-5",
    "family": "GPT",
@@ -11161,6 +11188,15 @@
    "benchmark": "frontiermath_tiers_1_3_v2",
    "score": 91.23,
    "release_date": "2026-11-18",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
+   "model": "gemini-helium_xhigh",
+   "key": "gemini-helium",
+   "family": "Gemini",
+   "benchmark": "frontiermath_tiers_1_3_v2",
+   "score": 88.77,
+   "release_date": "2026-12-18",
    "source": "https://epoch.ai/benchmarks"
   },
   {
@@ -11971,6 +12007,15 @@
    "benchmark": "furniture_assembly",
    "score": 89.17,
    "release_date": "2026-11-18",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
+   "model": "gemini-helium_xhigh",
+   "key": "gemini-helium",
+   "family": "Gemini",
+   "benchmark": "furniture_assembly",
+   "score": 76.67,
+   "release_date": "2026-12-18",
    "source": "https://epoch.ai/benchmarks"
   },
   {
@@ -13456,6 +13501,15 @@
    "benchmark": "gpqa_diamond",
    "score": 96.28,
    "release_date": "2026-11-18",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
+   "model": "gemini-helium_xhigh",
+   "key": "gemini-helium",
+   "family": "Gemini",
+   "benchmark": "gpqa_diamond",
+   "score": 93.62,
+   "release_date": "2026-12-18",
    "source": "https://epoch.ai/benchmarks"
   },
   {
@@ -19030,6 +19084,15 @@
    "source": "https://epoch.ai/benchmarks"
   },
   {
+   "model": "gemini-helium_xhigh",
+   "key": "gemini-helium",
+   "family": "Gemini",
+   "benchmark": "otis_mock_aime_2024_2025",
+   "score": 100.0,
+   "release_date": "2026-12-18",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
    "model": "gpt-3.5-turbo-0125",
    "key": "gpt-3-5-turbo-0125",
    "family": "GPT",
@@ -22510,6 +22573,15 @@
    "benchmark": "simpleqa_verified",
    "score": 75.2,
    "release_date": "2026-11-18",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
+   "model": "gemini-helium_xhigh",
+   "key": "gemini-helium",
+   "family": "Gemini",
+   "benchmark": "simpleqa_verified",
+   "score": 72.7,
+   "release_date": "2026-12-18",
    "source": "https://epoch.ai/benchmarks"
   },
   {
