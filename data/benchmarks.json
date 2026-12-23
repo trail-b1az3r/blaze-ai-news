@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T20:19:20Z",
+ "fetched_at": "2026-12-23T08:38:52Z",
  "source": "https://epoch.ai/data/benchmark_data.zip",
  "credit": "Epoch AI, 'Capabilities & benchmarking', epoch.ai, CC BY 4.0",
  "rows": [
@@ -697,6 +697,15 @@
    "source": "https://epoch.ai/benchmarks"
   },
   {
+   "model": "claude-opus-5-6_max",
+   "key": "claude-opus-5-6",
+   "family": "Claude",
+   "benchmark": "arc_agi_2_external",
+   "score": 95.42,
+   "release_date": "2026-12-21",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
    "model": "claude-sonnet-4-20250514_16K",
    "key": "claude-sonnet-4",
    "family": "Claude",
@@ -730,6 +739,15 @@
    "benchmark": "arc_agi_2_external",
    "score": 83.89,
    "release_date": "2026-09-28",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
+   "model": "claude-sonnet-5-6_high",
+   "key": "claude-sonnet-5-6",
+   "family": "Claude",
+   "benchmark": "arc_agi_2_external",
+   "score": 92.08,
+   "release_date": "2026-12-21",
    "source": "https://epoch.ai/benchmarks"
   },
   {
@@ -1381,6 +1399,15 @@
    "source": "https://arcprize.org/leaderboard"
   },
   {
+   "model": "claude-opus-5-6_max",
+   "key": "claude-opus-5-6",
+   "family": "Claude",
+   "benchmark": "arc_agi_external",
+   "score": 98.5,
+   "release_date": "2026-12-21",
+   "source": "https://arcprize.org/leaderboard"
+  },
+  {
    "model": "claude-sonnet-4-20250514_16K",
    "key": "claude-sonnet-4",
    "family": "Claude",
@@ -1414,6 +1441,15 @@
    "benchmark": "arc_agi_external",
    "score": 96.5,
    "release_date": "2026-09-28",
+   "source": "https://arcprize.org/leaderboard"
+  },
+  {
+   "model": "claude-sonnet-5-6_xhigh",
+   "key": "claude-sonnet-5-6",
+   "family": "Claude",
+   "benchmark": "arc_agi_external",
+   "score": 97.5,
+   "release_date": "2026-12-21",
    "source": "https://arcprize.org/leaderboard"
   },
   {
@@ -4459,12 +4495,30 @@
    "source": "https://epoch.ai/benchmarks"
   },
   {
+   "model": "claude-opus-5-6_xhigh",
+   "key": "claude-opus-5-6",
+   "family": "Claude",
+   "benchmark": "critpt_v2_external",
+   "score": 84.86,
+   "release_date": "2026-12-21",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
    "model": "claude-sonnet-5-5_max",
    "key": "claude-sonnet-5-5",
    "family": "Claude",
    "benchmark": "critpt_v2_external",
    "score": 75.71,
    "release_date": "2026-09-28",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
+   "model": "claude-sonnet-5-6_max",
+   "key": "claude-sonnet-5-6",
+   "family": "Claude",
+   "benchmark": "critpt_v2_external",
+   "score": 80.57,
+   "release_date": "2026-12-21",
    "source": "https://epoch.ai/benchmarks"
   },
   {
@@ -4546,6 +4600,15 @@
    "benchmark": "critpt_v2_external",
    "score": 78.0,
    "release_date": "2026-11-18",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
+   "model": "gemini-helium_high",
+   "key": "gemini-helium",
+   "family": "Gemini",
+   "benchmark": "critpt_v2_external",
+   "score": 79.14,
+   "release_date": "2026-12-18",
    "source": "https://epoch.ai/benchmarks"
   },
   {
@@ -4747,12 +4810,30 @@
    "source": "https://cursor.com/cursorbench"
   },
   {
+   "model": "claude-opus-5-6_max",
+   "key": "claude-opus-5-6",
+   "family": "Claude",
+   "benchmark": "cursorbench_external",
+   "score": 63.9,
+   "release_date": "2026-12-21",
+   "source": "https://cursor.com/cursorbench"
+  },
+  {
    "model": "claude-sonnet-5-5_max",
    "key": "claude-sonnet-5-5",
    "family": "Claude",
    "benchmark": "cursorbench_external",
    "score": 54.4,
    "release_date": "2026-09-28",
+   "source": "https://cursor.com/cursorbench"
+  },
+  {
+   "model": "claude-sonnet-5-6_max",
+   "key": "claude-sonnet-5-6",
+   "family": "Claude",
+   "benchmark": "cursorbench_external",
+   "score": 58.9,
+   "release_date": "2026-12-21",
    "source": "https://cursor.com/cursorbench"
   },
   {
@@ -21730,6 +21811,15 @@
    "source": "https://simple-bench.com/"
   },
   {
+   "model": "claude-opus-5-6_unknown",
+   "key": "claude-opus-5-6",
+   "family": "Claude",
+   "benchmark": "simplebench_external",
+   "score": 93.1,
+   "release_date": "2026-12-21",
+   "source": "https://simple-bench.com/"
+  },
+  {
    "model": "claude-sonnet-4-20250514_12K",
    "key": "claude-sonnet-4",
    "family": "Claude",
@@ -21763,6 +21853,15 @@
    "benchmark": "simplebench_external",
    "score": 75.9,
    "release_date": "2026-09-28",
+   "source": "https://simple-bench.com/"
+  },
+  {
+   "model": "claude-sonnet-5-6_unknown",
+   "key": "claude-sonnet-5-6",
+   "family": "Claude",
+   "benchmark": "simplebench_external",
+   "score": 88.9,
+   "release_date": "2026-12-21",
    "source": "https://simple-bench.com/"
   },
   {
