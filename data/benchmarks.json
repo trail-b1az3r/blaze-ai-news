@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T08:38:52Z",
+ "fetched_at": "2026-12-23T14:57:14Z",
  "source": "https://epoch.ai/data/benchmark_data.zip",
  "credit": "Epoch AI, 'Capabilities & benchmarking', epoch.ai, CC BY 4.0",
  "rows": [
@@ -6506,7 +6506,7 @@
    "key": "cerebras-gpt-13b",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 49.17,
+   "score": 49.29,
    "release_date": "2023-03-20",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6515,7 +6515,7 @@
    "key": "claude-2",
    "family": "Claude",
    "benchmark": "eci_scores",
-   "score": 117.53,
+   "score": 117.43,
    "release_date": "2023-07-11",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6524,7 +6524,7 @@
    "key": "claude-2-1",
    "family": "Claude",
    "benchmark": "eci_scores",
-   "score": 116.55,
+   "score": 116.5,
    "release_date": "2023-11-21",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6533,7 +6533,7 @@
    "key": "claude-3-5-haiku",
    "family": "Claude",
    "benchmark": "eci_scores",
-   "score": 124.65,
+   "score": 124.62,
    "release_date": "2024-10-22",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6551,7 +6551,7 @@
    "key": "claude-3-7-sonnet",
    "family": "Claude",
    "benchmark": "eci_scores",
-   "score": 141.29,
+   "score": 141.26,
    "release_date": "2025-02-24",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6560,7 +6560,7 @@
    "key": "claude-3-haiku",
    "family": "Claude",
    "benchmark": "eci_scores",
-   "score": 118.2,
+   "score": 118.14,
    "release_date": "2024-03-07",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6569,7 +6569,7 @@
    "key": "claude-3-opus",
    "family": "Claude",
    "benchmark": "eci_scores",
-   "score": 125.94,
+   "score": 125.91,
    "release_date": "2024-02-29",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6578,7 +6578,7 @@
    "key": "claude-3-sonnet",
    "family": "Claude",
    "benchmark": "eci_scores",
-   "score": 120.15,
+   "score": 120.13,
    "release_date": "2024-02-29",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6587,7 +6587,7 @@
    "key": "claude-fable-5",
    "family": "Claude",
    "benchmark": "eci_scores",
-   "score": 163.64,
+   "score": 163.62,
    "release_date": "2026-06-09",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6596,7 +6596,7 @@
    "key": "claude-fable-5-1",
    "family": "Claude",
    "benchmark": "eci_scores",
-   "score": 166.24,
+   "score": 166.26,
    "release_date": "2026-09-01",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6605,7 +6605,7 @@
    "key": "claude-fable-5-2",
    "family": "Claude",
    "benchmark": "eci_scores",
-   "score": 172.11,
+   "score": 172.09,
    "release_date": "2026-11-09",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6614,7 +6614,7 @@
    "key": "claude-haiku-4-5",
    "family": "Claude",
    "benchmark": "eci_scores",
-   "score": 141.92,
+   "score": 141.9,
    "release_date": "2025-10-15",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6632,7 +6632,7 @@
    "key": "claude-instant",
    "family": "Claude",
    "benchmark": "eci_scores",
-   "score": 114.19,
+   "score": 114.31,
    "release_date": "2023-08-09",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6641,7 +6641,7 @@
    "key": "claude-opus-4",
    "family": "Claude",
    "benchmark": "eci_scores",
-   "score": 143.17,
+   "score": 143.14,
    "release_date": "2025-05-22",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6650,7 +6650,7 @@
    "key": "claude-opus-4-1",
    "family": "Claude",
    "benchmark": "eci_scores",
-   "score": 144.29,
+   "score": 144.23,
    "release_date": "2025-08-05",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6659,7 +6659,7 @@
    "key": "claude-opus-4-5",
    "family": "Claude",
    "benchmark": "eci_scores",
-   "score": 151.14,
+   "score": 151.12,
    "release_date": "2025-11-24",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6668,7 +6668,7 @@
    "key": "claude-opus-4-6",
    "family": "Claude",
    "benchmark": "eci_scores",
-   "score": 155.99,
+   "score": 155.96,
    "release_date": "2026-02-05",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6686,7 +6686,7 @@
    "key": "claude-opus-4-8",
    "family": "Claude",
    "benchmark": "eci_scores",
-   "score": 159.58,
+   "score": 159.6,
    "release_date": "2026-05-28",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6695,7 +6695,7 @@
    "key": "claude-opus-5",
    "family": "Claude",
    "benchmark": "eci_scores",
-   "score": 164.25,
+   "score": 164.26,
    "release_date": "2026-07-24",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6709,11 +6709,20 @@
    "source": "https://epoch.ai/benchmarks"
   },
   {
+   "model": "Claude Opus 5.6",
+   "key": "claude-opus-5-6",
+   "family": "Claude",
+   "benchmark": "eci_scores",
+   "score": 174.7,
+   "release_date": "2026-12-21",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
    "model": "Claude Sonnet 4",
    "key": "claude-sonnet-4",
    "family": "Claude",
    "benchmark": "eci_scores",
-   "score": 142.02,
+   "score": 142.0,
    "release_date": "2025-05-22",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6722,7 +6731,7 @@
    "key": "claude-sonnet-4-5",
    "family": "Claude",
    "benchmark": "eci_scores",
-   "score": 147.15,
+   "score": 147.14,
    "release_date": "2025-09-29",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6740,7 +6749,7 @@
    "key": "claude-sonnet-5",
    "family": "Claude",
    "benchmark": "eci_scores",
-   "score": 156.73,
+   "score": 156.7,
    "release_date": "2026-06-30",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6749,8 +6758,17 @@
    "key": "claude-sonnet-5-5",
    "family": "Claude",
    "benchmark": "eci_scores",
-   "score": 165.92,
+   "score": 165.94,
    "release_date": "2026-09-28",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
+   "model": "Claude Sonnet 5.6",
+   "key": "claude-sonnet-5-6",
+   "family": "Claude",
+   "benchmark": "eci_scores",
+   "score": 168.94,
+   "release_date": "2026-12-21",
    "source": "https://epoch.ai/benchmarks"
   },
   {
@@ -6758,7 +6776,7 @@
    "key": "deepseek-coder-33b",
    "family": "DeepSeek",
    "benchmark": "eci_scores",
-   "score": 74.42,
+   "score": 74.63,
    "release_date": "2023-11-02",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6767,7 +6785,7 @@
    "key": "deepseek-coder-6-7b",
    "family": "DeepSeek",
    "benchmark": "eci_scores",
-   "score": 65.35,
+   "score": 65.53,
    "release_date": "2023-11-02",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6776,7 +6794,7 @@
    "key": "deepseek-coder-v2-lite-base",
    "family": "DeepSeek",
    "benchmark": "eci_scores",
-   "score": 98.74,
+   "score": 98.64,
    "release_date": "2024-06-13",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6785,7 +6803,7 @@
    "key": "deepseek-r1",
    "family": "DeepSeek",
    "benchmark": "eci_scores",
-   "score": 140.84,
+   "score": 140.85,
    "release_date": "2025-05-28",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6794,7 +6812,7 @@
    "key": "deepseek-v2",
    "family": "DeepSeek",
    "benchmark": "eci_scores",
-   "score": 120.65,
+   "score": 120.66,
    "release_date": "2024-05-07",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6803,7 +6821,7 @@
    "key": "deepseek-v3",
    "family": "DeepSeek",
    "benchmark": "eci_scores",
-   "score": 135.39,
+   "score": 135.35,
    "release_date": "2025-03-24",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6812,7 +6830,7 @@
    "key": "deepseek-v3-1",
    "family": "DeepSeek",
    "benchmark": "eci_scores",
-   "score": 140.7,
+   "score": 140.72,
    "release_date": "2025-08-21",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6830,7 +6848,7 @@
    "key": "deepseek-v4-1-flash",
    "family": "DeepSeek",
    "benchmark": "eci_scores",
-   "score": 156.68,
+   "score": 156.66,
    "release_date": "2026-09-09",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6848,7 +6866,7 @@
    "key": "deepseek-v4-flash",
    "family": "DeepSeek",
    "benchmark": "eci_scores",
-   "score": 146.7,
+   "score": 146.65,
    "release_date": "2026-04-24",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6866,7 +6884,7 @@
    "key": "deepseek-v4-pro",
    "family": "DeepSeek",
    "benchmark": "eci_scores",
-   "score": 149.95,
+   "score": 149.94,
    "release_date": "2026-04-24",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6884,7 +6902,7 @@
    "key": "gemini-1-0-pro",
    "family": "Gemini",
    "benchmark": "eci_scores",
-   "score": 114.59,
+   "score": 114.58,
    "release_date": "2023-12-13",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6893,7 +6911,7 @@
    "key": "gemini-1-5-flash",
    "family": "Gemini",
    "benchmark": "eci_scores",
-   "score": 127.2,
+   "score": 127.16,
    "release_date": "2024-09-24",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6911,7 +6929,7 @@
    "key": "gemini-2-0-flash",
    "family": "Gemini",
    "benchmark": "eci_scores",
-   "score": 133.81,
+   "score": 133.8,
    "release_date": "2025-02-05",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6920,7 +6938,7 @@
    "key": "gemini-2-0-flash-thinking",
    "family": "Gemini",
    "benchmark": "eci_scores",
-   "score": 133.51,
+   "score": 133.46,
    "release_date": "2025-01-21",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6929,7 +6947,7 @@
    "key": "gemini-2-0-pro",
    "family": "Gemini",
    "benchmark": "eci_scores",
-   "score": 135.36,
+   "score": 135.34,
    "release_date": "2025-02-05",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6938,7 +6956,7 @@
    "key": "gemini-2-5-flash",
    "family": "Gemini",
    "benchmark": "eci_scores",
-   "score": 141.88,
+   "score": 141.9,
    "release_date": "2025-09-25",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6956,7 +6974,7 @@
    "key": "gemini-2-5-pro",
    "family": "Gemini",
    "benchmark": "eci_scores",
-   "score": 144.78,
+   "score": 144.76,
    "release_date": "2025-06-05",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6965,7 +6983,7 @@
    "key": "gemini-3-1-flash-lite",
    "family": "Gemini",
    "benchmark": "eci_scores",
-   "score": 144.29,
+   "score": 144.2,
    "release_date": "2026-03-03",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6983,7 +7001,7 @@
    "key": "gemini-3-5-flash",
    "family": "Gemini",
    "benchmark": "eci_scores",
-   "score": 154.98,
+   "score": 154.94,
    "release_date": "2026-05-19",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -6992,7 +7010,7 @@
    "key": "gemini-3-5-flash-lite",
    "family": "Gemini",
    "benchmark": "eci_scores",
-   "score": 145.57,
+   "score": 145.51,
    "release_date": "2026-07-21",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7001,7 +7019,7 @@
    "key": "gemini-3-6-flash",
    "family": "Gemini",
    "benchmark": "eci_scores",
-   "score": 154.85,
+   "score": 154.83,
    "release_date": "2026-07-21",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7010,7 +7028,7 @@
    "key": "gemini-3-7-flash",
    "family": "Gemini",
    "benchmark": "eci_scores",
-   "score": 158.36,
+   "score": 158.32,
    "release_date": "2026-08-13",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7019,7 +7037,7 @@
    "key": "gemini-3-8-flash",
    "family": "Gemini",
    "benchmark": "eci_scores",
-   "score": 158.2,
+   "score": 158.17,
    "release_date": "2026-09-02",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7037,7 +7055,7 @@
    "key": "gemini-3-pro",
    "family": "Gemini",
    "benchmark": "eci_scores",
-   "score": 152.67,
+   "score": 152.7,
    "release_date": "2025-11-18",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7046,7 +7064,7 @@
    "key": "gemini-4-argon",
    "family": "Gemini",
    "benchmark": "eci_scores",
-   "score": 166.49,
+   "score": 166.5,
    "release_date": "2026-10-13",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7055,7 +7073,7 @@
    "key": "gemini-4-carbon",
    "family": "Gemini",
    "benchmark": "eci_scores",
-   "score": 169.62,
+   "score": 169.61,
    "release_date": "2026-11-10",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7064,7 +7082,7 @@
    "key": "gemini-4-hydrogen",
    "family": "Gemini",
    "benchmark": "eci_scores",
-   "score": 165.64,
+   "score": 165.63,
    "release_date": "2026-11-12",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7073,8 +7091,17 @@
    "key": "gemini-4-neon",
    "family": "Gemini",
    "benchmark": "eci_scores",
-   "score": 170.9,
+   "score": 170.89,
    "release_date": "2026-11-18",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
+   "model": "Gemini Helium",
+   "key": "gemini-helium",
+   "family": "Gemini",
+   "benchmark": "eci_scores",
+   "score": 166.72,
+   "release_date": "2026-12-18",
    "source": "https://epoch.ai/benchmarks"
   },
   {
@@ -7082,7 +7109,7 @@
    "key": "gpt-3-5-turbo",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 112.28,
+   "score": 112.23,
    "release_date": "2023-11-06",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7091,7 +7118,7 @@
    "key": "gpt-4",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 122.76,
+   "score": 122.77,
    "release_date": "2023-03-14",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7100,7 +7127,7 @@
    "key": "gpt-4-1",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 136.28,
+   "score": 136.27,
    "release_date": "2025-04-14",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7109,7 +7136,7 @@
    "key": "gpt-4-1-mini",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 134.58,
+   "score": 134.56,
    "release_date": "2025-04-14",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7118,7 +7145,7 @@
    "key": "gpt-4-1-nano",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 127.05,
+   "score": 127.02,
    "release_date": "2025-04-14",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7127,7 +7154,7 @@
    "key": "gpt-4-5",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 136.72,
+   "score": 136.7,
    "release_date": "2025-02-27",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7136,7 +7163,7 @@
    "key": "gpt-4-turbo",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 126.26,
+   "score": 126.25,
    "release_date": "2024-04-09",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7145,7 +7172,7 @@
    "key": "gpt-4o",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 128.58,
+   "score": 128.56,
    "release_date": "2024-05-13",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7154,7 +7181,7 @@
    "key": "gpt-4o-mini",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 123.44,
+   "score": 123.4,
    "release_date": "2024-07-18",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7181,7 +7208,7 @@
    "key": "gpt-5-2",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 154.36,
+   "score": 154.37,
    "release_date": "2025-12-11",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7190,7 +7217,7 @@
    "key": "gpt-5-2-pro",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 157.15,
+   "score": 157.21,
    "release_date": "2025-12-11",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7199,7 +7226,7 @@
    "key": "gpt-5-4",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 157.68,
+   "score": 157.69,
    "release_date": "2026-03-05",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7208,7 +7235,7 @@
    "key": "gpt-5-4-mini",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 149.24,
+   "score": 149.23,
    "release_date": "2026-03-17",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7217,7 +7244,7 @@
    "key": "gpt-5-4-nano",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 146.59,
+   "score": 146.61,
    "release_date": "2026-03-17",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7226,7 +7253,7 @@
    "key": "gpt-5-4-pro",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 160.25,
+   "score": 160.3,
    "release_date": "2026-03-05",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7235,7 +7262,7 @@
    "key": "gpt-5-5",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 160.15,
+   "score": 160.16,
    "release_date": "2026-04-23",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7244,7 +7271,7 @@
    "key": "gpt-5-5-pro",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 162.96,
+   "score": 163.01,
    "release_date": "2026-04-23",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7253,7 +7280,7 @@
    "key": "gpt-5-6-luna",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 156.63,
+   "score": 156.71,
    "release_date": "2026-07-09",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7262,7 +7289,7 @@
    "key": "gpt-5-6-sol",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 162.89,
+   "score": 162.92,
    "release_date": "2026-07-09",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7271,7 +7298,7 @@
    "key": "gpt-5-6-terra",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 160.52,
+   "score": 160.56,
    "release_date": "2026-07-09",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7280,7 +7307,7 @@
    "key": "gpt-5-mini",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 145.85,
+   "score": 145.87,
    "release_date": "2025-08-07",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7289,7 +7316,7 @@
    "key": "gpt-5-nano",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 138.88,
+   "score": 138.89,
    "release_date": "2025-08-07",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7307,7 +7334,7 @@
    "key": "gpt-6-1-sol",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 168.02,
+   "score": 168.0,
    "release_date": "2026-09-29",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7316,7 +7343,7 @@
    "key": "gpt-6-1-terra",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 167.51,
+   "score": 167.52,
    "release_date": "2026-10-26",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7325,7 +7352,7 @@
    "key": "gpt-6-2-astra",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 171.07,
+   "score": 171.04,
    "release_date": "2026-11-17",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7334,7 +7361,7 @@
    "key": "gpt-6-2-sol",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 169.37,
+   "score": 169.33,
    "release_date": "2026-11-17",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7343,7 +7370,7 @@
    "key": "gpt-6-3-astra",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 174.75,
+   "score": 174.66,
    "release_date": "2026-12-11",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7361,7 +7388,7 @@
    "key": "gpt-6-luna",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 156.81,
+   "score": 156.86,
    "release_date": "2026-09-22",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7370,7 +7397,7 @@
    "key": "gpt-6-sol",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 163.79,
+   "score": 163.85,
    "release_date": "2026-09-22",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7379,7 +7406,7 @@
    "key": "gpt-ada",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 177.39,
+   "score": 177.25,
    "release_date": "2026-12-21",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7388,7 +7415,7 @@
    "key": "gpt-oss-120b",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 139.73,
+   "score": 139.69,
    "release_date": "2025-08-05",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7397,7 +7424,7 @@
    "key": "gpt-oss-20b",
    "family": "GPT",
    "benchmark": "eci_scores",
-   "score": 134.76,
+   "score": 134.74,
    "release_date": "2025-08-05",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7406,7 +7433,7 @@
    "key": "kimi-k2",
    "family": "Kimi",
    "benchmark": "eci_scores",
-   "score": 140.48,
+   "score": 140.45,
    "release_date": "2025-07-12",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7415,7 +7442,7 @@
    "key": "kimi-k2-5",
    "family": "Kimi",
    "benchmark": "eci_scores",
-   "score": 148.5,
+   "score": 148.48,
    "release_date": "2026-01-27",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7424,7 +7451,7 @@
    "key": "kimi-k2-6",
    "family": "Kimi",
    "benchmark": "eci_scores",
-   "score": 151.51,
+   "score": 151.52,
    "release_date": "2026-04-20",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7433,7 +7460,7 @@
    "key": "kimi-k2-7-code",
    "family": "Kimi",
    "benchmark": "eci_scores",
-   "score": 151.0,
+   "score": 151.02,
    "release_date": "2026-06-12",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7442,7 +7469,7 @@
    "key": "kimi-k2-thinking",
    "family": "Kimi",
    "benchmark": "eci_scores",
-   "score": 145.77,
+   "score": 145.79,
    "release_date": "2025-11-06",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7451,7 +7478,7 @@
    "key": "kimi-k3",
    "family": "Kimi",
    "benchmark": "eci_scores",
-   "score": 158.37,
+   "score": 158.36,
    "release_date": "2026-07-16",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7460,7 +7487,7 @@
    "key": "kimi-k3-1-pro",
    "family": "Kimi",
    "benchmark": "eci_scores",
-   "score": 161.07,
+   "score": 161.08,
    "release_date": "2026-10-23",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7469,7 +7496,7 @@
    "key": "qwen-1",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 53.65,
+   "score": 53.42,
    "release_date": "2023-11-30",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7478,7 +7505,7 @@
    "key": "qwen-14b",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 101.13,
+   "score": 101.09,
    "release_date": "2023-09-24",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7487,7 +7514,7 @@
    "key": "qwen-3-5-flash",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 144.08,
+   "score": 144.06,
    "release_date": "2026-02-25",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7496,7 +7523,7 @@
    "key": "qwen-3-5-plus",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 146.84,
+   "score": 146.86,
    "release_date": "2026-02-16",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7505,7 +7532,7 @@
    "key": "qwen-3-6-35b-a3b",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 143.89,
+   "score": 143.91,
    "release_date": "2026-04-14",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7514,7 +7541,7 @@
    "key": "qwen-3-6-flash",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 144.02,
+   "score": 143.98,
    "release_date": "2026-04-27",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7523,7 +7550,7 @@
    "key": "qwen-3-6-max",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 149.21,
+   "score": 149.23,
    "release_date": "2026-04-20",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7532,7 +7559,7 @@
    "key": "qwen-3-6-plus",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 148.54,
+   "score": 148.59,
    "release_date": "2026-03-31",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7541,7 +7568,7 @@
    "key": "qwen-3-8-27b",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 150.74,
+   "score": 150.7,
    "release_date": "2026-08-14",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7550,7 +7577,7 @@
    "key": "qwen-3-8-max",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 157.39,
+   "score": 157.4,
    "release_date": "2026-08-02",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7559,7 +7586,7 @@
    "key": "qwen-7b",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 87.89,
+   "score": 87.81,
    "release_date": "2023-09-28",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7577,7 +7604,7 @@
    "key": "qwen2-5-7b",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 116.38,
+   "score": 116.37,
    "release_date": "2024-09-19",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7586,7 +7613,7 @@
    "key": "qwen2-5-coder",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 107.16,
+   "score": 107.28,
    "release_date": "2024-09-18",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7595,7 +7622,7 @@
    "key": "qwen2-5-coder-0-5b",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 66.57,
+   "score": 66.75,
    "release_date": "2024-09-18",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7604,7 +7631,7 @@
    "key": "qwen2-5-coder-14b",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 113.69,
+   "score": 113.62,
    "release_date": "2024-09-18",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7613,7 +7640,7 @@
    "key": "qwen2-5-coder-32b",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 118.83,
+   "score": 118.88,
    "release_date": "2024-09-18",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7622,7 +7649,7 @@
    "key": "qwen2-5-coder-3b",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 96.12,
+   "score": 96.41,
    "release_date": "2024-09-18",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7631,7 +7658,7 @@
    "key": "qwen2-5-max",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 131.28,
+   "score": 131.24,
    "release_date": "2025-01-25",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7640,7 +7667,7 @@
    "key": "qwen2-72b",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 122.74,
+   "score": 122.73,
    "release_date": "2024-06-07",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7649,7 +7676,7 @@
    "key": "qwen3-14b",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 135.92,
+   "score": 135.9,
    "release_date": "2025-04-29",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7658,7 +7685,7 @@
    "key": "qwen3-235b-a22b",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 138.43,
+   "score": 138.4,
    "release_date": "2025-04-28",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7667,7 +7694,7 @@
    "key": "qwen3-235b-a22b-instruct",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 138.37,
+   "score": 138.35,
    "release_date": "2025-07-25",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7676,7 +7703,7 @@
    "key": "qwen3-235b-a22b-thinking",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 143.6,
+   "score": 143.58,
    "release_date": "2025-07-25",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7685,7 +7712,7 @@
    "key": "qwen3-30b-a3b",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 134.09,
+   "score": 134.06,
    "release_date": "2025-04-29",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7694,7 +7721,7 @@
    "key": "qwen3-30b-a3b-instruct",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 134.59,
+   "score": 134.52,
    "release_date": "2025-07-29",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7703,7 +7730,7 @@
    "key": "qwen3-30b-a3b-thinking",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 138.14,
+   "score": 138.09,
    "release_date": "2025-07-30",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7712,7 +7739,7 @@
    "key": "qwen3-32b",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 136.73,
+   "score": 136.71,
    "release_date": "2025-04-29",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7721,7 +7748,7 @@
    "key": "qwen3-5-35b-a3b",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 143.9,
+   "score": 143.87,
    "release_date": "2026-02-24",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7730,7 +7757,7 @@
    "key": "qwen3-5-397b-a17b",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 147.54,
+   "score": 147.58,
    "release_date": "2026-02-13",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7739,7 +7766,7 @@
    "key": "qwen3-5-9b",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 139.44,
+   "score": 139.42,
    "release_date": "2026-02-24",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7748,7 +7775,7 @@
    "key": "qwen3-6-27b",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 146.71,
+   "score": 146.67,
    "release_date": "2026-04-22",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7757,7 +7784,7 @@
    "key": "qwen3-7-flash",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 144.45,
+   "score": 144.41,
    "release_date": "2026-07-27",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7766,7 +7793,7 @@
    "key": "qwen3-7-max",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 154.37,
+   "score": 154.38,
    "release_date": "2026-05-19",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7775,7 +7802,7 @@
    "key": "qwen3-7-plus",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 147.59,
+   "score": 147.6,
    "release_date": "2026-06-02",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7784,7 +7811,7 @@
    "key": "qwen3-8-max",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 155.65,
+   "score": 155.64,
    "release_date": "2026-09-01",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7793,7 +7820,7 @@
    "key": "qwen3-8b",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 132.04,
+   "score": 132.0,
    "release_date": "2025-04-28",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7802,7 +7829,7 @@
    "key": "qwen3-max",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 142.17,
+   "score": 142.19,
    "release_date": "2025-09-24",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7811,7 +7838,7 @@
    "key": "qwen4-35b-a3b",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 150.89,
+   "score": 150.88,
    "release_date": "2026-12-04",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -7829,7 +7856,7 @@
    "key": "qwq-32b",
    "family": "Qwen",
    "benchmark": "eci_scores",
-   "score": 136.38,
+   "score": 136.35,
    "release_date": "2025-03-05",
    "source": "https://epoch.ai/benchmarks"
   },
