@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T19:52:46Z",
+ "fetched_at": "2026-12-24T08:40:36Z",
  "source": "https://epoch.ai/data/benchmark_data.zip",
  "credit": "Epoch AI, 'Capabilities & benchmarking', epoch.ai, CC BY 4.0",
  "rows": [
@@ -652,7 +652,7 @@
    "source": "https://epoch.ai/benchmarks"
   },
   {
-   "model": "claude-opus-4-6_120K",
+   "model": "claude-opus-4-6_high",
    "key": "claude-opus-4-6",
    "family": "Claude",
    "benchmark": "arc_agi_2_external",
@@ -1354,7 +1354,7 @@
    "source": "https://arcprize.org/leaderboard"
   },
   {
-   "model": "claude-opus-4-6_120K",
+   "model": "claude-opus-4-6_high",
    "key": "claude-opus-4-6",
    "family": "Claude",
    "benchmark": "arc_agi_external",
@@ -5170,7 +5170,7 @@
    "source": "https://conceptualreasoning.ai/dtbench"
   },
   {
-   "model": "claude-fable-5-1_unknown",
+   "model": "claude-fable-5-1_max",
    "key": "claude-fable-5-1",
    "family": "Claude",
    "benchmark": "dtbench_external",
@@ -5179,7 +5179,7 @@
    "source": "https://conceptualreasoning.ai/dtbench"
   },
   {
-   "model": "claude-fable-5-2_unknown",
+   "model": "claude-fable-5-2_max",
    "key": "claude-fable-5-2",
    "family": "Claude",
    "benchmark": "dtbench_external",
@@ -5332,12 +5332,12 @@
    "source": "https://conceptualreasoning.ai/dtbench"
   },
   {
-   "model": "deepseek-chat",
-   "key": "deepseek",
+   "model": "DeepSeek-V3",
+   "key": "deepseek-v3",
    "family": "DeepSeek",
    "benchmark": "dtbench_external",
    "score": 62.67,
-   "release_date": "2025-12-01",
+   "release_date": "2024-12-26",
    "source": "https://conceptualreasoning.ai/dtbench"
   },
   {
@@ -5575,7 +5575,7 @@
    "source": "https://conceptualreasoning.ai/dtbench"
   },
   {
-   "model": "gemini-3.8-flash_unknown",
+   "model": "gemini-3.8-flash_high",
    "key": "gemini-3-8-flash",
    "family": "Gemini",
    "benchmark": "dtbench_external",
@@ -5629,12 +5629,12 @@
    "source": "https://conceptualreasoning.ai/dtbench"
   },
   {
-   "model": "gpt-3.5-turbo-0125",
-   "key": "gpt-3-5-turbo-0125",
+   "model": "gpt-3.5-turbo-1106",
+   "key": "gpt-3-5-turbo-1106",
    "family": "GPT",
    "benchmark": "dtbench_external",
    "score": 48.53,
-   "release_date": "2024-01-25",
+   "release_date": "2023-11-06",
    "source": "https://conceptualreasoning.ai/dtbench"
   },
   {
@@ -5674,12 +5674,12 @@
    "source": "https://conceptualreasoning.ai/dtbench"
   },
   {
-   "model": "gpt-4-turbo",
+   "model": "gpt-4-turbo-2024-04-09",
    "key": "gpt-4-turbo",
    "family": "GPT",
    "benchmark": "dtbench_external",
    "score": 61.6,
-   "release_date": "2023-11-06",
+   "release_date": "2024-04-09",
    "source": "https://conceptualreasoning.ai/dtbench"
   },
   {
@@ -14458,22 +14458,22 @@
    "source": "https://gso-bench.github.io/index.html"
   },
   {
-   "model": "claude-opus-4-20250514",
+   "model": "claude-opus-4-20250514_unknown",
    "key": "claude-opus-4",
    "family": "Claude",
    "benchmark": "gso_external",
-   "score": 6.9,
+   "score": 6.86,
    "release_date": "2025-05-22",
-   "source": "https://gso-bench.github.io/leaderboard.html"
+   "source": "https://gso-bench.github.io/index.html"
   },
   {
-   "model": "claude-opus-4-5-20251101",
+   "model": "claude-opus-4-5-20251101_unknown",
    "key": "claude-opus-4-5",
    "family": "Claude",
    "benchmark": "gso_external",
-   "score": 26.5,
+   "score": 26.47,
    "release_date": "2025-11-24",
-   "source": "https://gso-bench.github.io/leaderboard.html"
+   "source": "https://gso-bench.github.io/index.html"
   },
   {
    "model": "claude-opus-4-6_high",
@@ -15448,7 +15448,7 @@
    "source": "https://conceptualreasoning.ai/lmca"
   },
   {
-   "model": "claude-fable-5-1_unknown",
+   "model": "claude-fable-5-1_max",
    "key": "claude-fable-5-1",
    "family": "Claude",
    "benchmark": "lmca_external",
@@ -15601,12 +15601,12 @@
    "source": "https://conceptualreasoning.ai/lmca"
   },
   {
-   "model": "deepseek-chat",
-   "key": "deepseek",
+   "model": "DeepSeek-V3",
+   "key": "deepseek-v3",
    "family": "DeepSeek",
    "benchmark": "lmca_external",
    "score": 15.24,
-   "release_date": "2025-12-01",
+   "release_date": "2024-12-26",
    "source": "https://conceptualreasoning.ai/lmca"
   },
   {
@@ -15826,12 +15826,12 @@
    "source": "https://conceptualreasoning.ai/lmca"
   },
   {
-   "model": "gpt-3.5-turbo-0125",
-   "key": "gpt-3-5-turbo-0125",
+   "model": "gpt-3.5-turbo-1106",
+   "key": "gpt-3-5-turbo-1106",
    "family": "GPT",
    "benchmark": "lmca_external",
    "score": 9.65,
-   "release_date": "2024-01-25",
+   "release_date": "2023-11-06",
    "source": "https://conceptualreasoning.ai/lmca"
   },
   {
@@ -15871,12 +15871,12 @@
    "source": "https://conceptualreasoning.ai/lmca"
   },
   {
-   "model": "gpt-4-turbo",
+   "model": "gpt-4-turbo-2024-04-09",
    "key": "gpt-4-turbo",
    "family": "GPT",
    "benchmark": "lmca_external",
    "score": 9.78,
-   "release_date": "2023-11-06",
+   "release_date": "2024-04-09",
    "source": "https://conceptualreasoning.ai/lmca"
   },
   {
@@ -24133,11 +24133,11 @@
    "source": "https://www.tbench.ai/leaderboard/terminal-bench/2.0"
   },
   {
-   "model": "claude-opus-4-1-20250805",
+   "model": "claude-opus-4-1-20250805_unknown",
    "key": "claude-opus-4-1",
    "family": "Claude",
    "benchmark": "terminalbench_external",
-   "score": 38.0,
+   "score": 37.98,
    "release_date": "2025-08-05",
    "source": "https://www.tbench.ai/leaderboard/terminal-bench/2.0"
   },
@@ -24367,20 +24367,20 @@
    "source": "https://www.tbench.ai/leaderboard/terminal-bench/2.0"
   },
   {
-   "model": "gpt-oss-120b",
+   "model": "gpt-oss-120b_unknown",
    "key": "gpt-oss-120b",
    "family": "GPT",
    "benchmark": "terminalbench_external",
-   "score": 18.7,
+   "score": 18.69,
    "release_date": "2025-08-05",
    "source": "https://www.tbench.ai/leaderboard/terminal-bench/2.0"
   },
   {
-   "model": "gpt-oss-20b",
+   "model": "gpt-oss-20b_unknown",
    "key": "gpt-oss-20b",
    "family": "GPT",
    "benchmark": "terminalbench_external",
-   "score": 3.4,
+   "score": 3.37,
    "release_date": "2025-08-05",
    "source": "https://www.tbench.ai/leaderboard/terminal-bench/2.0"
   },
@@ -26155,15 +26155,6 @@
    "benchmark": "weirdml_external",
    "score": 49.23,
    "release_date": "2026-03-17",
-   "source": "https://htihle.github.io/weirdml.html"
-  },
-  {
-   "model": "gpt-5.4-pro-2026-03-05_none",
-   "key": "gpt-5-4-pro",
-   "family": "GPT",
-   "benchmark": "weirdml_external",
-   "score": 57.44,
-   "release_date": "2026-03-05",
    "source": "https://htihle.github.io/weirdml.html"
   },
   {
