@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T19:53:34Z",
+ "fetched_at": "2026-12-25T08:51:56Z",
  "source": "https://epoch.ai/data/benchmark_data.zip",
  "credit": "Epoch AI, 'Capabilities & benchmarking', epoch.ai, CC BY 4.0",
  "rows": [
@@ -24205,15 +24205,6 @@
    "source": "https://www.tbench.ai/leaderboard/terminal-bench/2.0"
   },
   {
-   "model": "gemini-2.5-flash-preview-09-2025",
-   "key": "gemini-2-5-flash-preview-09-2025",
-   "family": "Gemini",
-   "benchmark": "terminalbench_external",
-   "score": 17.1,
-   "release_date": "2025-09-25",
-   "source": "https://www.tbench.ai/leaderboard/terminal-bench/2.0"
-  },
-  {
    "model": "gemini-2.5-pro",
    "key": "gemini-2-5-pro",
    "family": "Gemini",
@@ -24259,11 +24250,11 @@
    "source": "https://www.tbench.ai/leaderboard/terminal-bench/2.0"
   },
   {
-   "model": "gpt-5.1-2025-11-13_medium",
+   "model": "gpt-5.1-2025-11-13_unknown",
    "key": "gpt-5-1",
    "family": "GPT",
    "benchmark": "terminalbench_external",
-   "score": 47.6,
+   "score": 47.58,
    "release_date": "2025-11-13",
    "source": "https://www.tbench.ai/leaderboard/terminal-bench/2.0"
   },
@@ -24272,7 +24263,7 @@
    "key": "gpt-5-1-codex",
    "family": "GPT",
    "benchmark": "terminalbench_external",
-   "score": 57.8,
+   "score": 57.75,
    "release_date": "2025-11-12",
    "source": "https://www.tbench.ai/leaderboard/terminal-bench/2.0"
   },
@@ -24389,7 +24380,7 @@
    "key": "kimi-k2",
    "family": "Kimi",
    "benchmark": "terminalbench_external",
-   "score": 27.8,
+   "score": 27.79,
    "release_date": "2025-07-12",
    "source": "https://www.tbench.ai/leaderboard/terminal-bench/2.0"
   },
@@ -25894,15 +25885,6 @@
    "benchmark": "weirdml_external",
    "score": 35.22,
    "release_date": "2025-06-17",
-   "source": "https://htihle.github.io/weirdml.html"
-  },
-  {
-   "model": "gemini-2.5-flash-lite-preview-06-17-thinking",
-   "key": "gemini-2-5-flash-lite-preview-06-17-thinking",
-   "family": "Gemini",
-   "benchmark": "weirdml_external",
-   "score": 35.22,
-   "release_date": "2025-06-17",
    "source": "https://epoch.ai/benchmarks"
   },
   {
@@ -26185,13 +26167,13 @@
    "source": "https://htihle.github.io/weirdml.html"
   },
   {
-   "model": "gpt-5-codex",
+   "model": "gpt-5-codex_high",
    "key": "gpt-5-codex",
    "family": "GPT",
    "benchmark": "weirdml_external",
    "score": 54.53,
    "release_date": "2025-09-15",
-   "source": "https://htihle.github.io/weirdml.html"
+   "source": "https://epoch.ai/benchmarks"
   },
   {
    "model": "gpt-5-mini-2025-08-07_high",
@@ -26236,7 +26218,7 @@
    "benchmark": "weirdml_external",
    "score": 48.17,
    "release_date": "2025-08-05",
-   "source": "https://htihle.github.io/weirdml.html"
+   "source": "https://epoch.ai/benchmarks"
   },
   {
    "model": "gpt-oss-20b_high",
