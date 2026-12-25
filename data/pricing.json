@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T08:51:56Z",
+ "fetched_at": "2026-12-25T14:51:15Z",
  "source": "https://openrouter.ai/api/v1/models",
  "note": "USD per 1M tokens. Blended = (3 x input + 1 x output) / 4.",
  "models": [
@@ -393,9 +393,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "family": "DeepSeek",
    "key": "deepseek-v4-1-flash-1214",
-   "input_per_mtok": 0.02,
-   "output_per_mtok": 0.1,
-   "blended_per_mtok": 0.04,
+   "input_per_mtok": 0.013,
+   "output_per_mtok": 0.21,
+   "blended_per_mtok": 0.0622,
    "listed": "2026-12-14",
    "source": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
   },
@@ -750,6 +750,17 @@
    "blended_per_mtok": 2.225,
    "listed": "2026-10-23",
    "source": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+  },
+  {
+   "id": "moonshotai/kimi-k3.2-flash",
+   "name": "MoonshotAI: Kimi K3.2 Flash",
+   "family": "Kimi",
+   "key": "kimi-k3-2-flash",
+   "input_per_mtok": 0.3,
+   "output_per_mtok": 1.2,
+   "blended_per_mtok": 0.525,
+   "listed": "2026-12-25",
+   "source": "https://openrouter.ai/moonshotai/kimi-k3.2-flash"
   },
   {
    "id": "openai/gpt-4.1",
