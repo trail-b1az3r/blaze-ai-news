@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T18:46:57Z",
+ "fetched_at": "2026-12-28T09:38:46Z",
  "source": "https://openrouter.ai/api/v1/models",
  "note": "USD per 1M tokens. Blended = (3 x input + 1 x output) / 4.",
  "models": [
@@ -393,9 +393,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "family": "DeepSeek",
    "key": "deepseek-v4-1-flash-1214",
-   "input_per_mtok": 0.15,
-   "output_per_mtok": 0.6,
-   "blended_per_mtok": 0.2625,
+   "input_per_mtok": 0.02,
+   "output_per_mtok": 0.1,
+   "blended_per_mtok": 0.04,
    "listed": "2026-12-14",
    "source": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
   },
@@ -1757,9 +1757,9 @@
    "name": "Qwen: Qwen3.8 27B",
    "family": "Qwen",
    "key": "qwen3-8-27b",
-   "input_per_mtok": 0.04,
-   "output_per_mtok": 2.3,
-   "blended_per_mtok": 0.605,
+   "input_per_mtok": 0.06,
+   "output_per_mtok": 1.96,
+   "blended_per_mtok": 0.535,
    "listed": "2026-08-14",
    "source": "https://openrouter.ai/qwen/qwen3.8-27b"
   },
