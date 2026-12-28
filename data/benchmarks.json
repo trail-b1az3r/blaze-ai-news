@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T09:38:46Z",
+ "fetched_at": "2026-12-28T17:54:29Z",
  "source": "https://epoch.ai/data/benchmark_data.zip",
  "credit": "Epoch AI, 'Capabilities & benchmarking', epoch.ai, CC BY 4.0",
  "rows": [
@@ -23210,7 +23210,7 @@
    "key": "claude-fable-5-2",
    "family": "Claude",
    "benchmark": "spireclimb",
-   "score": 17.0,
+   "score": 16.17,
    "release_date": "2026-11-09",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -23381,7 +23381,7 @@
    "key": "claude-fable-5-2",
    "family": "Claude",
    "benchmark": "spireclimb_sts1_a20_heart",
-   "score": 16.67,
+   "score": 15.0,
    "release_date": "2026-11-09",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -23399,7 +23399,7 @@
    "key": "claude-opus-5-6",
    "family": "Claude",
    "benchmark": "spireclimb_sts1_a20_heart",
-   "score": 20.0,
+   "score": 28.33,
    "release_date": "2026-12-21",
    "source": "https://epoch.ai/benchmarks"
   },
@@ -23417,7 +23417,7 @@
    "key": "claude-sonnet-5-6",
    "family": "Claude",
    "benchmark": "spireclimb_sts1_a20_heart",
-   "score": 8.33,
+   "score": 10.0,
    "release_date": "2026-12-21",
    "source": "https://epoch.ai/benchmarks"
   },
