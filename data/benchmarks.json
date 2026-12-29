@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T15:50:24Z",
+ "fetched_at": "2026-12-29T21:08:16Z",
  "source": "https://epoch.ai/data/benchmark_data.zip",
  "credit": "Epoch AI, 'Capabilities & benchmarking', epoch.ai, CC BY 4.0",
  "rows": [
@@ -3691,6 +3691,15 @@
    "benchmark": "chess_puzzles",
    "score": 45.0,
    "release_date": "2026-10-23",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
+   "model": "kimi-k3.2-flash_max",
+   "key": "kimi-k3-2-flash",
+   "family": "Kimi",
+   "benchmark": "chess_puzzles",
+   "score": 45.0,
+   "release_date": "2026-12-22",
    "source": "https://epoch.ai/benchmarks"
   },
   {
@@ -14467,6 +14476,15 @@
    "source": "https://epoch.ai/benchmarks"
   },
   {
+   "model": "kimi-k3.2-flash_max",
+   "key": "kimi-k3-2-flash",
+   "family": "Kimi",
+   "benchmark": "gpqa_diamond",
+   "score": 92.11,
+   "release_date": "2026-12-22",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
    "model": "qwen-max-2025-01-25",
    "key": "qwen-max",
    "family": "Qwen",
@@ -23476,6 +23494,15 @@
    "source": "https://epoch.ai/benchmarks"
   },
   {
+   "model": "kimi-k3.2-flash_max",
+   "key": "kimi-k3-2-flash",
+   "family": "Kimi",
+   "benchmark": "simpleqa_verified",
+   "score": 34.8,
+   "release_date": "2026-12-22",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
    "model": "Qwen3-235B-A22B-Thinking-2507",
    "key": "qwen3-235b-a22b-thinking-2507",
    "family": "Qwen",
@@ -23671,6 +23698,15 @@
    "benchmark": "spireclimb",
    "score": 1.33,
    "release_date": "2026-09-28",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
+   "model": "claude-sonnet-5-6_max",
+   "key": "claude-sonnet-5-6",
+   "family": "Claude",
+   "benchmark": "spireclimb",
+   "score": 13.0,
+   "release_date": "2026-12-21",
    "source": "https://epoch.ai/benchmarks"
   },
   {
@@ -24031,6 +24067,15 @@
    "benchmark": "spireclimb_sts2_a10",
    "score": 2.67,
    "release_date": "2026-09-28",
+   "source": "https://epoch.ai/benchmarks"
+  },
+  {
+   "model": "claude-sonnet-5-6_max",
+   "key": "claude-sonnet-5-6",
+   "family": "Claude",
+   "benchmark": "spireclimb_sts2_a10",
+   "score": 16.0,
+   "release_date": "2026-12-21",
    "source": "https://epoch.ai/benchmarks"
   },
   {
