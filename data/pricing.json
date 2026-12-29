@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T23:43:18Z",
+ "fetched_at": "2026-12-29T09:22:45Z",
  "source": "https://openrouter.ai/api/v1/models",
  "note": "USD per 1M tokens. Blended = (3 x input + 1 x output) / 4.",
  "models": [
@@ -349,9 +349,9 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "family": "DeepSeek",
    "key": "deepseek-v4-pro",
-   "input_per_mtok": 0.8587,
-   "output_per_mtok": 1.5217,
-   "blended_per_mtok": 1.0244,
+   "input_per_mtok": 0.89,
+   "output_per_mtok": 1.5069,
+   "blended_per_mtok": 1.0442,
    "listed": "2026-04-24",
    "source": "https://openrouter.ai/deepseek/deepseek-v4-pro"
   },
@@ -393,9 +393,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "family": "DeepSeek",
    "key": "deepseek-v4-1-flash-1214",
-   "input_per_mtok": 0.02,
-   "output_per_mtok": 0.1,
-   "blended_per_mtok": 0.04,
+   "input_per_mtok": 0.015,
+   "output_per_mtok": 0.06,
+   "blended_per_mtok": 0.0262,
    "listed": "2026-12-14",
    "source": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
   },
@@ -1405,9 +1405,9 @@
    "name": "Qwen: Qwen3 235B A22B Instruct 2507",
    "family": "Qwen",
    "key": "qwen3-235b-a22b-2507",
-   "input_per_mtok": 0.14,
-   "output_per_mtok": 0.8,
-   "blended_per_mtok": 0.305,
+   "input_per_mtok": 0.09,
+   "output_per_mtok": 0.55,
+   "blended_per_mtok": 0.205,
    "listed": "2025-07-21",
    "source": "https://openrouter.ai/qwen/qwen3-235b-a22b-2507"
   },
