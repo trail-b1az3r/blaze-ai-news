@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T15:16:29Z",
+ "fetched_at": "2026-12-30T20:38:55Z",
  "source": "https://openrouter.ai/api/v1/models",
  "note": "USD per 1M tokens. Blended = (3 x input + 1 x output) / 4.",
  "models": [
@@ -349,9 +349,9 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "family": "DeepSeek",
    "key": "deepseek-v4-pro",
-   "input_per_mtok": 0.9,
-   "output_per_mtok": 1.7,
-   "blended_per_mtok": 1.1,
+   "input_per_mtok": 0.8991,
+   "output_per_mtok": 1.7982,
+   "blended_per_mtok": 1.1239,
    "listed": "2026-04-24",
    "source": "https://openrouter.ai/deepseek/deepseek-v4-pro"
   },
