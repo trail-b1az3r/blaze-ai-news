@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T14:37:44Z",
+ "fetched_at": "2027-01-02T19:17:15Z",
  "source": "https://openrouter.ai/api/v1/models",
  "note": "USD per 1M tokens. Blended = (3 x input + 1 x output) / 4.",
  "models": [
